@@ -33,25 +33,42 @@ def load():
     return df[df.role_type.isin(["lead", "supporting"])]
 
 
-def genre_concentration(genres):
-    """Share of films whose first-listed genre is the star's most common one (0-1)."""
+def genre_tags(genres):
+    """Share of films tagged with each genre. IMDb lists up to 3 genres per film in
+    alphabetical order, so every tag counts rather than only the first one.
+    "Drama" is left out: almost every film here carries it, so it says nothing about a brand."""
     g = genres.dropna()
-    return g.value_counts(normalize=True).iloc[0] if len(g) else np.nan
+    if not len(g):
+        return pd.Series(dtype=float)
+    tags = g.str.split(",").explode()
+    return tags[tags != "Drama"].value_counts() / len(g)
+
+
+def genre_concentration(genres):
+    """Share of the star's films that carry their most common genre tag (0-1)."""
+    tags = genre_tags(genres)
+    return tags.iloc[0] if len(tags) else np.nan
+
+
+MIN_VERDICTS = 5   # don't report a hit rate from fewer films than this
 
 
 def phase_summary(df):
     def agg(g):
         known = g[g.verdict != "unknown"]
+        enough = len(known) >= MIN_VERDICTS
         return pd.Series({
             "films": len(g),
             "films_with_verdict": len(known),
-            "hit_rate": (known.verdict == "hit").mean() if len(known) else np.nan,
-            "flop_rate": (known.verdict == "flop").mean() if len(known) else np.nan,
+            "hit_rate": (known.verdict == "hit").mean() if enough else np.nan,
+            "flop_rate": (known.verdict == "flop").mean() if enough else np.nan,
+            "lead_share": (g.role_type == "lead").mean(),
+            "franchise_share": g.franchise.mean(),
             "mean_imdb_rating": g.imdb_rating.mean(),
             "median_imdb_votes": g.imdb_votes.median(),
             "median_gross_adj_usd": g.gross_adj_usd.median(),
-            "top_genre": g.primary_genre.mode().iloc[0] if g.primary_genre.notna().any() else None,
-            "genre_concentration": genre_concentration(g.primary_genre),
+            "top_genre": genre_tags(g.genres).index[0] if g.genres.notna().any() else None,
+            "genre_concentration": genre_concentration(g.genres),
         })
     return df.groupby(["group", "star", "career_phase"]).apply(agg, include_groups=False).reset_index()
 
@@ -122,17 +139,16 @@ def chart_early_vs_late(summary, metric, label, fname, fmt="{:.0%}"):
 
 def chart_genre_brand(df):
     stars = df[df.group == "star"]
-    top = stars.primary_genre.value_counts().index[:8]
-    share = (stars[stars.primary_genre.isin(top)]
-             .groupby(["star", "career_phase"]).primary_genre.value_counts(normalize=True)
-             .unstack(fill_value=0)[top])
+    share = stars.groupby(["star", "career_phase"]).genres.apply(genre_tags).unstack(fill_value=0)
+    top = share.mean().sort_values(ascending=False).index[:8]
+    share = share[top]
     fig, ax = plt.subplots(figsize=(9, 0.4 * len(share) + 1.5))
-    im = ax.imshow(share.values, cmap="Blues", vmin=0, vmax=max(share.values.max(), 0.01), aspect="auto")
+    im = ax.imshow(share.values, cmap="Blues", vmin=0, vmax=1, aspect="auto")
     ax.set_xticks(range(len(top)), top, rotation=30, ha="right")
     ax.set_yticks(range(len(share)), [f"{s} - {p}" for s, p in share.index])
     ax.grid(False)
-    fig.colorbar(im, ax=ax, label="Share of films", shrink=0.8)
-    ax.set_title("Genre brand: what each star was known for, early vs late", loc="left")
+    fig.colorbar(im, ax=ax, label="Share of films with this genre tag", shrink=0.8)
+    ax.set_title("Genre brand: what each star was known for, early vs late (Drama left out)", loc="left")
     fig.tight_layout()
     fig.savefig(CHARTS / "genre_brand.png")
     plt.close(fig)
@@ -147,7 +163,7 @@ def main():
     recovery.to_csv(PROCESSED / "flop_recovery.csv", index=False)
 
     chart_timelines(df)
-    chart_early_vs_late(summary, "hit_rate", "Hit rate (worldwide gross at least 2.5x budget)", "hit_rate_early_vs_late.png")
+    chart_early_vs_late(summary, "hit_rate", "Hit rate: share of films grossing 2.5x budget or more\n(not shown where fewer than 5 films have figures)", "hit_rate_early_vs_late.png")
     chart_early_vs_late(summary, "mean_imdb_rating", "Average IMDb rating", "rating_early_vs_late.png", fmt="{:.1f}")
     chart_genre_brand(df)
 

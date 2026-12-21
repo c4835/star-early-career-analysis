@@ -1,0 +1,819 @@
+tconst,nconst,ordering,category,characters,imdb_id,star,industry,group,birth_year,film,originalTitle,release_year,runtime_min,genres,imdb_rating,imdb_votes,director
+tt0063036,nm0000134,2,actor,"[""Jon Rubin""]",nm0000134,Robert De Niro,Hollywood,star,1943,Greetings,Greetings,1968,88,"Comedy,Drama",5.6,4737,Brian De Palma
+tt0064086,nm0000821,7,actor,"[""Narrator""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Bhuvan Shome,Bhuvan Shome,1969,96,"Comedy,Drama",7.2,644,Mrinal Sen
+tt0064915,nm0000821,6,actor,"[""Anwar Ali Anwar""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Saat Hindustani,Saat Hindustani,1969,144,"Action,Adventure,Drama",6.3,261,Khwaja Ahmad Abbas
+tt0064924,nm0000134,1,actor,"[""Sam Nicoletti""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Swap,Sam's Song,1969,89,Drama,3.4,1081,Jordan Leondopoulos
+tt0065198,nm0000134,7,actor,"[""Cecil""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Wedding Party,The Wedding Party,1969,92,Comedy,4.6,1905,"Brian De Palma, Wilford Leach, Cynthia Munroe"
+tt0065481,nm0000134,7,actor,"[""Lloyd Barker""]",nm0000134,Robert De Niro,Hollywood,star,1943,Bloody Mama,Bloody Mama,1970,90,"Crime,Drama",5.7,4378,Roger Corman
+tt0065836,nm0000134,1,actor,"[""Jon Rubin""]",nm0000134,Robert De Niro,Hollywood,star,1943,"Hi, Mom!","Hi, Mom!",1970,87,"Comedy,Drama",6.1,7288,Brian De Palma
+tt0066763,nm0000821,2,actor,"[""Dr. Bhaskar K. Bannerjee""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Anand,Anand,1971,122,"Drama,Musical",8.1,38238,Hrishikesh Mukherjee
+tt0066856,nm0000134,6,actor,"[""Danny""]",nm0000134,Robert De Niro,Hollywood,star,1943,Born to Win,Born to Win,1971,88,"Comedy,Crime,Drama",5.8,2566,Ivan Passer
+tt0067124,nm0000134,5,actor,"[""Mario""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Gang That Couldn't Shoot Straight,The Gang That Couldn't Shoot Straight,1971,96,"Comedy,Crime",4.8,1761,James Goldstone
+tt0067266,nm0000134,9,actor,"[""Mardigian - Cab Driver""]",nm0000134,Robert De Niro,Hollywood,star,1943,Jennifer on My Mind,Jennifer on My Mind,1971,90,Comedy,3.9,566,Noel Black
+tt0067549,nm0000199,1,actor,"[""Bobby""]",nm0000199,Al Pacino,Hollywood,star,1940,The Panic in Needle Park,The Panic in Needle Park,1971,110,Drama,7.1,23027,Jerry Schatzberg
+tt0067555,nm0000821,1,actor,"[""Kumar Sen""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Parwana,Parwana,1971,93,"Romance,Thriller",6.7,262,Jyoti Swaroop
+tt0067636,nm0000821,2,actor,"[""Ram G. Chandra""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Pyar Ki Kahani,Pyar Ki Kahani,1971,150,"Drama,Romance",5.6,119,Ravikant Nagaich
+tt0067668,nm0000821,5,actor,"[""Chhotu""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Reshma and Shera,Reshma Aur Shera,1971,158,"Drama,Musical,Romance",6.6,287,Sunil Dutt
+tt0068255,nm0000821,1,actor,"[""Birju""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Bansi Birju,Bansi Birju,1972,116,"Drama,Romance",5.2,73,Prakash Verma
+tt0068305,nm0000821,3,actor,"[""Ravi Kumar""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Bombay to Goa,Bombay to Goa,1972,132,"Action,Adventure,Comedy",6.7,1399,"Mehmood, S. Ramanathan"
+tt0068532,nm0000821,1,actor,"[""Manmohan Akash Tyagi""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Ek Nazar,Ek Nazar,1972,122,"Drama,Romance",5.8,145,B.R. Ishara
+tt0068646,nm0000199,2,actor,"[""Michael""]",nm0000199,Al Pacino,Hollywood,star,1940,The Godfather,The Godfather,1972,175,"Crime,Drama",9.2,2279478,Francis Ford Coppola
+tt0068753,nm0000821,3,actor,"[""Dalaljit (Guest Appearance)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Jaban,Jaban,1972,,,5.8,33,Palash Bannerjee
+tt0069152,nm0000821,1,actor,"[""Jai Shankar Rai""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Raaste Kaa Patthar,Raaste Kaa Patthar,1972,133,"Drama,Romance",5.0,140,Mukul Dutta
+tt0069218,nm0000821,2,actor,"[""Mohan""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Sanjog,Sanjog,1972,150,"Comedy,Drama,Family",5.7,193,S.S. Balan
+tt0069671,nm0000821,1,actor,"[""Subir Kumar (Beeru)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Abhimaan,Abhimaan,1973,122,"Drama,Musical",7.7,3331,Hrishikesh Mukherjee
+tt0069751,nm0000821,2,actor,"[""Dual Role (Shyamu & Deepak)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Bandhe Haath,Bandhe Haath,1973,139,"Action,Drama",5.4,157,O.P. Goyle
+tt0069765,nm0000134,2,actor,"[""Bruce Pearson""]",nm0000134,Robert De Niro,Hollywood,star,1943,Bang the Drum Slowly,Bang the Drum Slowly,1973,96,"Drama,Sport",6.7,6961,John D. Hancock
+tt0070097,nm0000821,3,actor,"[""Ratan""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Gehri Chaal,Gehri Chaal,1973,147,"Action,Crime,Thriller",5.4,189,C.V. Sridhar
+tt0070379,nm0000134,1,actor,"[""Johnny Boy""]",nm0000134,Robert De Niro,Hollywood,star,1943,Mean Streets,Mean Streets,1973,112,"Crime,Drama,Thriller",7.1,130847,Martin Scorsese
+tt0070434,nm0000821,3,actor,"[""Vikram (Vicky) Maharaj""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Namak Haraam,Namak Haraam,1973,146,Drama,7.2,1999,Hrishikesh Mukherjee
+tt0070637,nm0000821,2,actor,"[""Moti""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Saudagar,Saudagar,1973,131,"Drama,Family",7.4,999,Sudhendu Roy
+tt0070643,nm0000199,2,actor,"[""Lion""]",nm0000199,Al Pacino,Hollywood,star,1940,Scarecrow,Scarecrow,1973,112,Drama,7.2,22598,Jerry Schatzberg
+tt0070666,nm0000199,1,actor,"[""Serpico""]",nm0000199,Al Pacino,Hollywood,star,1940,Serpico,Serpico,1973,130,"Biography,Crime,Drama",7.7,151419,Sidney Lumet
+tt0070947,nm0000821,1,actor,"[""Insp. Vijay Khanna""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Zanjeer,Zanjeer,1973,145,"Action,Crime,Drama",7.5,4617,Prakash Mehra
+tt0071205,nm0000821,1,actor,"[""Amit Srivastav""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Benaam,Benaam,1974,117,"Drama,Mystery,Thriller",6.6,409,Narendra Bedi
+tt0071562,nm0000199,1,actor,"[""Michael""]",nm0000199,Al Pacino,Hollywood,star,1940,The Godfather Part II,The Godfather Part II,1974,202,"Crime,Drama",9.0,1528560,Francis Ford Coppola
+tt0071562,nm0000134,2,actor,"[""Vito Corleone""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Godfather Part II,The Godfather Part II,1974,202,"Crime,Drama",9.0,1528560,Francis Ford Coppola
+tt0071714,nm0000821,2,actor,"[""Amitabh Sharma (Amit)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Kasauti,Kasauti,1974,131,"Drama,Romance",5.5,165,Aravind Sen
+tt0071800,nm0000821,1,actor,"[""Ravi Khanna""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Majboor,Majboor,1974,155,"Drama,Mystery,Thriller",7.1,902,Ravi Tandon
+tt0072100,nm0000821,6,actor,"[""Vijay""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Roti Kapada Aur Makaan,Roti Kapada Aur Makaan,1974,159,"Action,Drama,Musical",6.8,1038,Manoj Kumar
+tt0072783,nm0000821,3,actor,"[""Professor Sukumar Sinha""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Chupke Chupke,Chupke Chupke,1975,146,"Comedy,Drama,Romance",8.3,14231,Hrishikesh Mukherjee
+tt0072860,nm0000821,1,actor,"[""Vijay Verma""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Deewaar,Deewaar,1975,174,"Action,Crime,Drama",8.0,13470,Yash Chopra
+tt0072890,nm0000199,1,actor,"[""Sonny""]",nm0000199,Al Pacino,Hollywood,star,1940,Dog Day Afternoon,Dog Day Afternoon,1975,125,"Biography,Crime,Drama",8.0,296928,Sidney Lumet
+tt0072972,nm0000821,4,actor,"[""Rajesh (Raj)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Faraar,Faraar,1975,136,"Action,Crime,Drama",6.7,405,Shankar Mukherjee
+tt0073104,nm0000821,1,actor,"[""Vijay""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Hera Pheri,Hera Pheri,1976,164,"Action,Comedy,Crime",6.6,1250,Prakash Mehra
+tt0073391,nm0000821,2,actor,"[""Shekhar Dayal""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Mili,Mili,1975,150,"Drama,Family,Musical",7.4,1585,Hrishikesh Mukherjee
+tt0073707,nm0000821,3,actor,"[""Jai""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Sholay,Sholay,1975,162,"Action,Adventure,Comedy",8.1,64480,Ramesh Sippy
+tt0073924,nm0000821,3,actor,"[""Badal""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Zameer,Zameer,1975,136,"Action,Drama",6.0,500,Ravi Chopra
+tt0074084,nm0000134,1,actor,"[""Alfredo Berlinghieri""]",nm0000134,Robert De Niro,Hollywood,star,1943,1900,Novecento,1976,317,"Drama,History",7.6,28273,Bernardo Bertolucci
+tt0074417,nm0000821,1,actor,"[""Amit Roy""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Do Anjaane,Do Anjaane,1976,155,Drama,6.6,558,Dulal Guha
+tt0074417,nm0000821,2,actor,"[""Naresh Dutt""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Do Anjaane,Do Anjaane,1976,155,Drama,6.6,558,Dulal Guha
+tt0074730,nm0000821,1,actor,"[""Amitabh Malhotra""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Kabhi Kabhie,Kabhie Kabhie,1976,177,"Drama,Romance",7.1,2786,Yash Chopra
+tt0074777,nm0000134,1,actor,"[""Monroe Stahr""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Last Tycoon,The Last Tycoon,1976,123,"Drama,Romance",6.2,10479,Elia Kazan
+tt0075314,nm0000134,1,actor,"[""Travis Bickle""]",nm0000134,Robert De Niro,Hollywood,star,1943,Taxi Driver,Taxi Driver,1976,114,"Crime,Drama",8.2,1052274,Martin Scorsese
+tt0075632,nm0000821,1,actor,"[""Thakur Dharam Chand 'Dharma'""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Adalat,Adalat,1976,138,"Action,Drama,Family",6.3,406,Narendra Bedi
+tt0075632,nm0000821,2,actor,"[""Raju""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Adalat,Adalat,1976,138,"Action,Drama,Family",6.3,406,Narendra Bedi
+tt0075653,nm0000821,1,actor,"[""Alok Prasad""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Alaap,Alaap,1977,160,"Drama,Musical",6.6,433,Hrishikesh Mukherjee
+tt0075669,nm0000821,4,actor,"[""Anthony Gonzalves""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Amar Akbar Anthony,Amar Akbar Anthony,1977,184,"Action,Comedy,Drama",7.4,9207,Manmohan Desai
+tt0075774,nm0000199,1,actor,"[""Bobby""]",nm0000199,Al Pacino,Hollywood,star,1940,Bobby Deerfield,Bobby Deerfield,1977,124,"Drama,Romance",5.8,5343,Sydney Pollack
+tt0076177,nm0000821,3,actor,"[""Ahmed Reza""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Immaan Dharam,Immaan Dharam,1977,156,"Action,Drama",5.5,258,Desh Mukherjee
+tt0076259,nm0000821,1,actor,"[""Shiva""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Khoon Pasina,Khoon Pasina,1977,210,"Action,Drama",6.0,458,Rakesh Kumar
+tt0076259,nm0000821,2,actor,"[""Tiger""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Khoon Pasina,Khoon Pasina,1977,210,"Action,Drama",6.0,458,Rakesh Kumar
+tt0076451,nm0000134,2,actor,"[""Jimmy Doyle""]",nm0000134,Robert De Niro,Hollywood,star,1943,"New York, New York","New York, New York",1977,155,"Drama,Music,Musical",6.6,24391,Martin Scorsese
+tt0076527,nm0000821,2,actor,"[""Amit""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Parvarish,Parvarish,1977,162,"Action,Crime,Drama",6.8,1191,Manmohan Desai
+tt0077226,nm0000821,3,actor,"[""Ram Kumar Chandra""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Besharam,Besharam,1978,139,"Action,Drama",5.0,168,Deven Verma
+tt0077226,nm0000821,4,actor,"[""Prince Chandrashekar""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Besharam,Besharam,1978,139,"Action,Drama",5.0,168,Deven Verma
+tt0077416,nm0000134,1,actor,"[""Michael""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Deer Hunter,The Deer Hunter,1978,183,"Drama,War",8.1,392934,Michael Cimino
+tt0077451,nm0000821,1,actor,"[""Don""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Don,Don,1978,166,"Action,Crime,Thriller",7.7,13726,Chandra Barot
+tt0077451,nm0000821,2,actor,"[""Vijay""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Don,Don,1978,166,"Action,Crime,Thriller",7.7,13726,Chandra Barot
+tt0077596,nm0000821,1,actor,"[""Jeeva""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Ganga Ki Saugand,Ganga Ki Saugand,1978,142,"Action,Drama",5.0,263,Sultan Ahmed
+tt0077792,nm0000821,2,actor,"[""Dual Role (Amit & Shankar)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Kasme Vaade,Kasme Vaade,1978,147,"Action,Crime,Drama",6.4,533,Ramesh Behl
+tt0078418,nm0000821,2,actor,"[""Vijay Kumar""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Trishul,Trishul,1978,167,"Action,Drama,Musical",7.6,2888,Yash Chopra
+tt0078718,nm0000199,1,actor,"[""Arthur Kirkland""]",nm0000199,Al Pacino,Hollywood,star,1940,And Justice for All,...And Justice for All,1979,119,"Crime,Drama,Thriller",7.4,47459,Norman Jewison
+tt0079236,nm0000821,1,actor,"[""Dual Role (Jay & Insp. Vijay)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,The Great Gambler,The Great Gambler,1979,161,"Action,Crime,Romance",6.4,838,Shakti Samanta
+tt0079382,nm0000821,2,actor,"[""Inder Saxena""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Jurmana,Jurmana,1979,139,"Drama,Romance",6.8,263,Hrishikesh Mukherjee
+tt0079386,nm0000821,1,actor,"[""Vijay Pal Singh""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Kaala Patthar,Kaala Patthar,1979,176,"Action,Drama,History",7.5,3253,Yash Chopra
+tt0079526,nm0000821,1,actor,"[""Ajay Chandra""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Manzil,Manzil,1979,113,"Drama,Family,Romance",6.9,436,Basu Chatterjee
+tt0079584,nm0000821,1,actor,"[""Natwarlal""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Mr. Natwarlal,Mr. Natwarlal,1979,148,"Action,Comedy,Romance",6.5,1656,Rakesh Kumar
+tt0079590,nm0000821,1,actor,"[""Sikandar""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Muqaddar Ka Sikandar,Muqaddar Ka Sikandar,1978,189,"Drama,Romance",7.4,3426,Prakash Mehra
+tt0079963,nm0000821,2,actor,"[""Amit Kapoor""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Suhaag,Suhaag,1979,164,"Action,Comedy,Drama",6.5,1365,Manmohan Desai
+tt0080376,nm0000821,1,actor,"[""Inspector Abhijeet Rai""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Barsaat Ki Ek Raat,Barsaat Ki Ek Raat,1981,142,"Romance,Thriller",6.1,440,Shakti Samanta
+tt0080569,nm0000199,1,actor,"[""Steve Burns""]",nm0000199,Al Pacino,Hollywood,star,1940,Cruising,Cruising,1980,102,"Crime,Drama,Mystery",6.5,31973,William Friedkin
+tt0080638,nm0000821,3,actor,"[""Vijay""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Do Aur Do Paanch,Do Aur Do Paanch,1980,132,"Action,Comedy,Drama",6.8,1218,Rakesh Kumar
+tt0080638,nm0000821,4,actor,"[""Ram""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Do Aur Do Paanch,Do Aur Do Paanch,1980,132,"Action,Comedy,Drama",6.8,1218,Rakesh Kumar
+tt0080653,nm0000821,1,actor,"[""Vijay Varma""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Dostana,Dostana,1980,152,"Action,Crime,Drama",6.4,1294,Raj Khosla
+tt0081398,nm0000134,1,actor,"[""Jake La Motta""]",nm0000134,Robert De Niro,Hollywood,star,1943,Raging Bull,Raging Bull,1980,129,"Biography,Drama,Sport",8.1,417444,Martin Scorsese
+tt0081401,nm0000821,2,actor,"[""Police Inspector Balram Singh""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Ram Balram,Ram Balram,1980,169,"Action,Comedy,Drama",6.2,686,Vijay Anand
+tt0081491,nm0000821,2,actor,"[""Vijay Kumar""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Shaan,Shaan,1980,181,"Action,Adventure,Comedy",7.0,3466,Ramesh Sippy
+tt0082162,nm0000821,9,self,"[""Self""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Chashme Buddoor,Chashme Buddoor,1981,145,"Comedy,Family,Romance",7.9,2945,Sai Paranjpye
+tt0082594,nm0000821,1,actor,"[""Kallu""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Kaalia,Kaalia,1981,157,"Action,Drama",6.7,1985,Tinnu Anand
+tt0082594,nm0000821,2,actor,"[""Kaalia""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Kaalia,Kaalia,1981,157,"Action,Drama",6.7,1985,Tinnu Anand
+tt0082644,nm0000821,1,actor,"[""Heera""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Laawaris,Laawaris,1981,189,"Action,Drama,Musical",7.0,2738,Prakash Mehra
+tt0082797,nm0000821,1,actor,"[""John Jaani Janardhan""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Naseeb,Naseeb,1981,197,"Action,Musical,Romance",7.1,2286,Manmohan Desai
+tt0083081,nm0000821,1,actor,"[""Amit Malhotra""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Silsila,Silsila,1981,182,"Drama,Family,Romance",7.1,3619,Yash Chopra
+tt0083169,nm0000129,5,actor,"[""David Shawn""]",nm0000129,Tom Cruise,Hollywood,star,1962,Taps,Taps,1981,126,Drama,6.8,22461,Harold Becker
+tt0083232,nm0000134,1,actor,"[""Des Spellacy""]",nm0000134,Robert De Niro,Hollywood,star,1943,True Confessions,True Confessions,1981,108,"Crime,Drama",6.3,10527,Ulu Grosbard
+tt0083289,nm0000821,2,actor,"[""Jagga (Special Appearance)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Walayati Babu,Walayati Babu,1981,92,"Comedy,Romance",5.0,37,Dharam Kumar
+tt0083349,nm0000821,1,actor,"[""Kishan Kumar""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Yaarana,Yaarana,1981,138,"Action,Comedy,Drama",6.9,2199,Rakesh Kumar
+tt0083598,nm0000199,1,actor,"[""Ivan Travalian""]",nm0000199,Al Pacino,Hollywood,star,1940,Author! Author!,Author! Author!,1982,110,"Comedy,Drama,Family",6.2,6259,Arthur Hiller
+tt0083636,nm0000821,1,actor,"[""Dr. Sudhir Roy""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Bemisal,Bemisal,1982,142,"Drama,Family",6.8,586,Hrishikesh Mukherjee
+tt0083636,nm0000821,2,actor,"[""Adhir Roy""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Bemisal,Bemisal,1982,142,"Drama,Family",6.8,586,Hrishikesh Mukherjee
+tt0083820,nm0000821,1,actor,"[""Master Dinanath""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Desh Premee,Desh Premee,1982,165,"Action,Comedy,Drama",5.8,687,Manmohan Desai
+tt0083820,nm0000821,2,actor,"[""Raju""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Desh Premee,Desh Premee,1982,165,"Action,Comedy,Drama",5.8,687,Manmohan Desai
+tt0084199,nm0000821,2,actor,"[""Govind Srivastav ('Chhotu Ustad')""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Khud-Daar,Khud-Daar,1982,169,"Action,Drama",6.6,556,Ravi Tandon
+tt0084385,nm0000821,2,actor,"[""Arjun Singh""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Namak Halaal,Namak Halaal,1982,171,"Action,Comedy,Drama",7.2,3192,Prakash Mehra
+tt0084393,nm0000821,1,actor,"[""Shankar (Sheru)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Nastik,Nastik,1983,152,"Action,Drama",5.4,489,Pramod Chakravorty
+tt0084393,nm0000821,2,actor,"[""Bhola""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Nastik,Nastik,1983,152,"Action,Drama",5.4,489,Pramod Chakravorty
+tt0084630,nm0000821,1,actor,"[""Ravi Anand""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Satte Pe Satta,Satte Pe Satta,1982,160,"Action,Comedy,Drama",7.2,4103,Raj N. Sippy
+tt0084630,nm0000821,2,actor,"[""Babu""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Satte Pe Satta,Satte Pe Satta,1982,160,"Action,Comedy,Drama",7.2,4103,Raj N. Sippy
+tt0084667,nm0000821,2,actor,"[""Vijay A. Kumar""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Shakti,Shakti,1982,166,"Action,Crime,Drama",7.6,2676,Ramesh Sippy
+tt0085154,nm0000129,1,actor,"[""Stef""]",nm0000129,Tom Cruise,Hollywood,star,1962,All the Right Moves,All the Right Moves,1983,91,"Drama,Romance,Sport",6.0,21490,Michael Chapman
+tt0085165,nm0000821,5,actor,"[""Jan Nisar Akthar Khan (Special Appearance)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Andhaa Kaanoon,Andhaa Kaanoon,1983,155,"Action,Crime,Drama",6.3,976,Rama Rao Tatineni
+tt0085361,nm0000821,1,actor,"[""Iqbal A. Khan""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Coolie,Coolie,1983,177,"Action,Comedy,Drama",6.6,3148,"Manmohan Desai, Prayag Raj"
+tt0085794,nm0000134,1,actor,"[""Rupert Pupkin""]",nm0000134,Robert De Niro,Hollywood,star,1943,The King of Comedy,The King of Comedy,1982,109,"Comedy,Crime,Drama",7.8,137191,Martin Scorsese
+tt0085868,nm0000129,1,actor,"[""Woody""]",nm0000129,Tom Cruise,Hollywood,star,1962,Losin' It,Losin' It,1982,100,"Comedy,Drama",5.0,6077,Curtis Hanson
+tt0085886,nm0000821,3,actor,"[""Triple role (Amit""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Mahaan,Mahaan,1983,181,"Action,Comedy,Drama",6.0,617,S. Ramanathan
+tt0085886,nm0000821,4,actor,"[""Rana Ranveer, Guru & Insp. Shankar)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Mahaan,Mahaan,1983,181,"Action,Comedy,Drama",6.0,617,S. Ramanathan
+tt0086066,nm0000129,7,actor,"[""Steve Randle""]",nm0000129,Tom Cruise,Hollywood,star,1962,The Outsiders,The Outsiders,1983,91,"Crime,Drama",7.0,113000,Francis Ford Coppola
+tt0086156,nm0000821,1,actor,"[""Ramdas""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Pukar,Pukar,1983,161,"Action,Drama,Musical",5.8,421,Ramesh Behl
+tt0086156,nm0000821,2,actor,"[""Ronnie""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Pukar,Pukar,1983,161,"Action,Drama,Musical",5.8,421,Ramesh Behl
+tt0086200,nm0000129,1,actor,"[""Joel""]",nm0000129,Tom Cruise,Hollywood,star,1962,Risky Business,Risky Business,1983,99,"Comedy,Crime,Drama",6.8,111072,Paul Brickman
+tt0086250,nm0000199,1,actor,"[""Tony Montana""]",nm0000199,Al Pacino,Hollywood,star,1940,Scarface,Scarface,1983,170,"Crime,Drama",8.3,1046350,Brian De Palma
+tt0087233,nm0000134,1,actor,"[""Frank Raftis""]",nm0000134,Robert De Niro,Hollywood,star,1943,Falling in Love,Falling in Love,1984,106,"Drama,Romance",6.5,17180,Ulu Grosbard
+tt0087474,nm0000821,1,actor,"[""A.C.P. Amar Nath""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Inquilaab,Inquilaab,1984,152,"Action,Drama,Musical",5.8,390,Rama Rao Tatineni
+tt0087536,nm0000821,8,actor,"[""Narrator""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Kanoon Kya Karega,Kanoon Kya Karega,1984,,"Crime,Thriller",5.9,80,Mukul Anand
+tt0087843,nm0000134,1,actor,"[""Noodles""]",nm0000134,Robert De Niro,Hollywood,star,1943,Once Upon a Time in America,C'era una volta in America,1984,229,"Crime,Drama",8.3,415473,Sergio Leone
+tt0087908,nm0000821,6,self,"[""Self - Guest Appearance""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Pet Pyaar Aur Paap,Pet Pyaar Aur Paap,1984,128,"Drama,Family",6.6,46,Durai
+tt0088099,nm0000821,1,actor,"[""Vicky Kapoor""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Sharaabi,Sharaabi,1984,180,"Comedy,Drama,Romance",7.3,3498,Prakash Mehra
+tt0088846,nm0000134,3,actor,"[""Harry Tuttle""]",nm0000134,Robert De Niro,Hollywood,star,1943,Brazil,Brazil,1985,132,"Drama,Sci-Fi,Thriller",7.8,224651,Terry Gilliam
+tt0089194,nm0000821,3,actor,"[""Karan Kumar (Guest Role)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Geraftaar,Geraftaar,1985,167,"Action,Drama",6.0,606,Prayag Raj
+tt0089469,nm0000129,1,actor,"[""Jack""]",nm0000129,Tom Cruise,Hollywood,star,1962,Legend,Legend,1985,89,"Adventure,Fantasy,Romance",6.3,82118,Ridley Scott
+tt0089552,nm0000821,1,actor,"[""Raju Singh (Mard)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Mard,Mard,1985,177,"Action,Comedy,Drama",6.3,2532,"Manmohan Desai, Anil Nagarath, Pammy Varma"
+tt0089913,nm0000199,1,actor,"[""Tom Dobb""]",nm0000199,Al Pacino,Hollywood,star,1940,Revolution,Revolution,1985,126,"Adventure,Drama,History",5.3,8372,Hugh Hudson
+tt0090575,nm0000821,1,actor,"[""David D'Costa""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Aakhree Raasta,Aakhree Raasta,1986,164,"Action,Crime,Drama",7.1,1814,Bhagyaraj
+tt0090575,nm0000821,2,actor,"[""Insp. Vijay Sandaliya""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Aakhree Raasta,Aakhree Raasta,1986,164,"Action,Crime,Drama",7.1,1814,Bhagyaraj
+tt0090863,nm0000129,2,actor,"[""Vincent""]",nm0000129,Tom Cruise,Hollywood,star,1962,The Color of Money,The Color of Money,1986,119,"Drama,Sport",7.0,103793,Martin Scorsese
+tt0091530,nm0000134,1,actor,"[""Mendoza""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Mission,The Mission,1986,125,"Adventure,Drama,History",7.4,71091,Roland Joffé
+tt0091598,nm0310173,2,actor,"[""Ravi Kapoor""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Naam,Naam,1986,177,"Action,Crime,Drama",7.3,1292,Mahesh Bhatt
+tt0092099,nm0000129,1,actor,"[""Maverick""]",nm0000129,Tom Cruise,Hollywood,star,1962,Top Gun,Top Gun,1986,109,"Action,Drama",7.0,566009,Tony Scott
+tt0092563,nm0000134,2,actor,"[""Louis Cyphre""]",nm0000134,Robert De Niro,Hollywood,star,1943,Angel Heart,Angel Heart,1987,113,"Horror,Mystery,Thriller",7.2,106924,Alan Parker
+tt0093949,nm0000821,1,actor,"[""Inspector Vijay Kumar Srivastava""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Shahenshah,Shahenshah,1988,175,"Action,Adventure",6.3,2870,Tinnu Anand
+tt0093949,nm0000821,2,actor,"[""Shahenshah""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Shahenshah,Shahenshah,1988,175,"Action,Adventure",6.3,2870,Tinnu Anand
+tt0094226,nm0000134,3,actor,"[""Al Capone""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Untouchables,The Untouchables,1987,119,"Crime,Drama,Thriller",7.8,359604,Brian De Palma
+tt0094889,nm0000129,1,actor,"[""Brian Flanagan""]",nm0000129,Tom Cruise,Hollywood,star,1962,Cocktail,Cocktail,1988,104,"Comedy,Drama,Romance",6.0,100521,Roger Donaldson
+tt0095198,nm0000821,1,actor,"[""Ganga Prasad""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Gangaa Jamunaa Saraswathi,Gangaa Jamunaa Saraswathi,1988,187,"Action,Drama,Romance",4.7,837,Manmohan Desai
+tt0095432,nm0000821,2,self,"[""Self - Guest Appearance""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Kaun Jeeta Kaun Haara,Kaun Jeeta Kaun Haara,1987,119,"Comedy,Drama",5.9,44,Rakesh Kumar
+tt0095631,nm0000134,1,actor,"[""Jack Walsh""]",nm0000134,Robert De Niro,Hollywood,star,1943,Midnight Run,Midnight Run,1988,126,"Action,Comedy,Crime",7.5,106347,Martin Brest
+tt0095953,nm0000129,2,actor,"[""Charlie Babbitt""]",nm0000129,Tom Cruise,Hollywood,star,1962,Rain Man,Rain Man,1988,133,Drama,8.0,594576,Barry Levinson
+tt0096140,nm0000821,3,actor,"[""Police Inspector (Sp Appearance)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Soorma Bhopali,Soorma Bhopali,1988,153,Comedy,5.5,85,Jagdeep
+tt0096969,nm0000129,1,actor,"[""Ron Kovic""]",nm0000129,Tom Cruise,Hollywood,star,1962,Born on the Fourth of July,Born on the Fourth of July,1989,145,"Biography,Drama,War",7.2,127137,Oliver Stone
+tt0097607,nm0000134,1,actor,"[""Megs""]",nm0000134,Robert De Niro,Hollywood,star,1943,Jacknife,Jacknife,1989,102,"Drama,War",6.4,7302,David Hugh Jones
+tt0097609,nm0000821,1,actor,"[""Goga""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Jaadugar,Jaadugar,1989,173,"Comedy,Fantasy",4.3,669,Prakash Mehra
+tt0097769,nm0000199,1,actor,"[""Graham""]",nm0000199,Al Pacino,Hollywood,star,1940,The Local Stigmatic,The Local Stigmatic,1990,56,Drama,5.5,1854,David F. Wheeler
+tt0097812,nm0000821,1,actor,"[""Guru""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Main Azaad Hoon,Main Azaad Hoon,1989,160,Drama,7.3,868,Tinnu Anand
+tt0097812,nm0000821,2,actor,"[""Azaad""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Main Azaad Hoon,Main Azaad Hoon,1989,160,Drama,7.3,868,Tinnu Anand
+tt0098273,nm0000199,1,actor,"[""Det. Frank Keller""]",nm0000199,Al Pacino,Hollywood,star,1940,Sea of Love,Sea of Love,1989,113,"Crime,Drama,Mystery",6.8,49671,Harold Becker
+tt0098491,nm0000821,1,actor,"[""Dual Role (Toofan & Shyam)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Toofan,Toofan,1989,174,"Action,Crime,Drama",5.2,1237,Ketan Desai
+tt0098625,nm0000134,1,actor,"[""Ned""]",nm0000134,Robert De Niro,Hollywood,star,1943,We're No Angels,We're No Angels,1989,106,"Comedy,Crime",6.1,26706,Neil Jordan
+tt0098976,nm0000821,1,actor,"[""Bhim Singh""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Aaj Ka Arjun,Aaj Ka Arjun,1990,164,"Action,Crime,Drama",4.6,770,K.C. Bokadia
+tt0098999,nm0000821,1,actor,"[""Vijay Dinanath Chavan""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Agneepath,Agneepath,1990,174,"Action,Crime,Drama",7.6,10150,Mukul Anand
+tt0099077,nm0000134,1,actor,"[""Leonard Lowe""]",nm0000134,Robert De Niro,Hollywood,star,1943,Awakenings,Awakenings,1990,121,"Biography,Drama",7.8,180433,Penny Marshall
+tt0099371,nm0000129,1,actor,"[""Cole Trickle""]",nm0000129,Tom Cruise,Hollywood,star,1962,Days of Thunder,Days of Thunder,1990,107,"Action,Drama,Sport",6.2,107954,Tony Scott
+tt0099422,nm0000199,3,actor,"[""Big Boy Caprice""]",nm0000199,Al Pacino,Hollywood,star,1940,Dick Tracy,Dick Tracy,1990,105,"Action,Comedy,Crime",6.2,71296,Warren Beatty
+tt0099674,nm0000199,1,actor,"[""Michael Corleone""]",nm0000199,Al Pacino,Hollywood,star,1940,The Godfather Part III,The Godfather Part III,1990,162,"Crime,Drama",7.5,464535,Francis Ford Coppola
+tt0099685,nm0000134,1,actor,"[""James Conway""]",nm0000134,Robert De Niro,Hollywood,star,1943,GoodFellas,GoodFellas,1990,145,"Biography,Crime,Drama",8.7,1428563,Martin Scorsese
+tt0099953,nm0000821,6,self,"[""Self""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Kroadh,Kroadh,1990,144,"Action,Crime,Drama",4.8,295,Shashilal K. Nair
+tt0100680,nm0000134,2,actor,"[""Stanley Cox""]",nm0000134,Robert De Niro,Hollywood,star,1943,Stanley & Iris,Stanley & Iris,1990,104,"Drama,Romance",6.4,9717,Martin Ritt
+tt0101283,nm0000821,1,actor,"[""Ajooba""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Ajooba,Ajooba,1990,178,"Action,Adventure,Comedy",5.3,1690,"Shashi Kapoor, Gennadiy Vasilev"
+tt0101283,nm0000821,2,actor,"[""Ali""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Ajooba,Ajooba,1990,178,"Action,Adventure,Comedy",5.3,1690,"Shashi Kapoor, Gennadiy Vasilev"
+tt0101284,nm0000821,1,actor,"[""Insp. Vijay Verma""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Akayla,Akayla,1991,180,"Action,Crime,Drama",5.3,568,Ramesh Sippy
+tt0101393,nm0000134,3,actor,"[""Donald Rimgale""]",nm0000134,Robert De Niro,Hollywood,star,1943,Backdraft,Backdraft,1991,137,"Action,Drama,Mystery",6.7,95734,Ron Howard
+tt0101540,nm0000134,1,actor,"[""Max Cady""]",nm0000134,Robert De Niro,Hollywood,star,1943,Cape Fear,Cape Fear,1991,128,"Crime,Drama,Thriller",7.3,252940,Martin Scorsese
+tt0101627,nm0000138,7,actor,"[""Josh""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Critters 3,Critters 3,1991,86,"Comedy,Horror,Sci-Fi",4.5,14767,Kristine Peterson
+tt0101732,nm0451321,9,actor,"[""Karan D. Singh""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Dil Aashna Hai (...The Heart Knows),Dil Aashna Hai (...The Heart Knows),1992,164,"Drama,Romance",4.9,2055,Hema Malini
+tt0101912,nm0000199,1,actor,"[""Johnny""]",nm0000199,Al Pacino,Hollywood,star,1940,Frankie and Johnny,Frankie & Johnny,1991,118,"Comedy,Drama,Romance",6.8,40211,Garry Marshall
+tt0101984,nm0000134,1,actor,"[""David Merrill""]",nm0000134,Robert De Niro,Hollywood,star,1943,Guilty by Suspicion,Guilty by Suspicion,1991,105,Drama,6.6,10736,Irwin Winkler
+tt0101992,nm0310173,6,actor,"[""Bunty""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Hai Meri Jaan,Hai Meri Jaan,1991,135,"Drama,Family",5.4,22,Roopesh Kumar
+tt0102071,nm0000821,1,actor,"[""Tiger""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Hum,Hum,1991,184,"Action,Comedy,Drama",6.9,3843,Mukul Anand
+tt0102071,nm0000821,2,actor,"[""Shekhar""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Hum,Hum,1991,184,"Action,Comedy,Drama",6.9,3843,Mukul Anand
+tt0102119,nm0000821,1,actor,"[""Indrajeet""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Indrajeet,Indrajeet,1991,166,"Action,Drama",4.4,351,K.V. Raju
+tt0102119,nm0310173,3,actor,"[""Vijay""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Indrajeet,Indrajeet,1991,166,"Action,Drama",4.4,351,K.V. Raju
+tt0102702,nm0310173,5,actor,"[""Advocate Shakti Yadav""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Pratigyabadh,Pratigyabadh,1991,125,"Action,Crime,Drama",5.9,61,Ravi Chopra
+tt0104231,nm0000129,1,actor,"[""Joseph Donnelly""]",nm0000129,Tom Cruise,Hollywood,star,1962,Far and Away,Far and Away,1992,140,"Adventure,Drama,Romance",6.6,74937,Ron Howard
+tt0104257,nm0000129,1,actor,"[""Lt. Daniel Kaffee""]",nm0000129,Tom Cruise,Hollywood,star,1962,A Few Good Men,A Few Good Men,1992,138,"Drama,Thriller",7.8,326185,Rob Reiner
+tt0104348,nm0000199,1,actor,"[""Ricky Roma""]",nm0000199,Al Pacino,Hollywood,star,1940,Glengarry Glen Ross,Glengarry Glen Ross,1992,100,"Crime,Drama,Mystery",7.6,128469,James Foley
+tt0104607,nm0000821,1,actor,"[""Baadshah Khan""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Khuda Gawah,Khuda Gawah,1992,193,"Action,Adventure,Drama",6.6,2467,Mukul Anand
+tt0105001,nm0000134,1,actor,"[""Harry Fabian""]",nm0000134,Robert De Niro,Hollywood,star,1943,Night and the City,Night and the City,1992,105,"Crime,Drama",5.8,5622,Irwin Winkler
+tt0105156,nm0000138,9,actor,"[""Guy""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Poison Ivy,Poison Ivy,1992,93,"Drama,Thriller",5.4,21964,Katt Shea
+tt0105315,nm0747149,4,actor,"[""Deepak""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Sapne Saajan Ke,Sapne Saajan Ke,1992,162,"Drama,Romance",3.8,208,Lawrence D'Souza
+tt0105323,nm0000199,1,actor,"[""Lt. Col. Frank Slade""]",nm0000199,Al Pacino,Hollywood,star,1940,Scent of a Woman,Scent of a Woman,1992,156,Drama,8.0,379529,Martin Brest
+tt0106333,nm0451321,1,actor,"[""Ajay Sharma""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Baazigar,Baazigar,1993,175,"Crime,Drama,Musical",7.6,32457,"Abbas Alibhai Burmawalla, Mastan Alibhai Burmawalla"
+tt0106489,nm0000134,1,actor,"[""Lorenzo""]",nm0000134,Robert De Niro,Hollywood,star,1943,A Bronx Tale,A Bronx Tale,1993,121,"Crime,Drama",7.8,193552,Robert De Niro
+tt0106519,nm0000199,1,actor,"[""Carlito""]",nm0000199,Al Pacino,Hollywood,star,1940,Carlito's Way,Carlito's Way,1993,144,"Crime,Drama,Thriller",7.9,253387,Brian De Palma
+tt0106918,nm0000129,1,actor,"[""Mitch McDeere""]",nm0000129,Tom Cruise,Hollywood,star,1962,The Firm,The Firm,1993,154,"Crime,Drama,Mystery",6.9,166744,Sydney Pollack
+tt0107060,nm0747149,4,actor,"[""Rahul Malhotra""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Gumrah,Gumrah,1993,149,"Action,Crime,Drama",6.1,1176,Mahesh Bhatt
+tt0107321,nm0451321,2,actor,"[""Anil Bansal""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,King Uncle,King Uncle,1993,171,"Comedy,Drama,Family",5.3,3444,Rakesh Roshan
+tt0107473,nm0000134,1,actor,"[""Wayne 'Mad Dog' Dobie""]",nm0000134,Robert De Niro,Hollywood,star,1943,Mad Dog and Glory,Mad Dog and Glory,1993,97,"Comedy,Crime,Drama",6.3,24371,John McNaughton
+tt0107820,nm0310173,1,actor,"[""Karamraj 'Raju'""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Phool,Phool,1993,,Romance,4.6,138,Singeetam Srinivasa Rao
+tt0107820,nm0310173,2,actor,"[""Gopal""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Phool,Phool,1993,,Romance,4.6,138,Singeetam Srinivasa Rao
+tt0108330,nm0000134,1,actor,"[""Dwight""]",nm0000134,Robert De Niro,Hollywood,star,1943,This Boy's Life,This Boy's Life,1993,115,"Biography,Drama",7.2,63667,Michael Caton-Jones
+tt0108330,nm0000138,2,actor,"[""Toby""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,This Boy's Life,This Boy's Life,1993,115,"Biography,Drama",7.2,63667,Michael Caton-Jones
+tt0108550,nm0000138,2,actor,"[""Arnie Grape""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,What's Eating Gilbert Grape,What's Eating Gilbert Grape,1993,118,Drama,7.7,273266,Lasse Hallström
+tt0109069,nm0000821,4,actor,"[""Special Appearance (Song)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Akka,Akka,1994,,,3.9,31,Shridhar Joshi
+tt0109134,nm0451321,2,actor,"[""Vijay Agnihotri""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Anjaam,Anjaam,1994,170,"Crime,Drama,Thriller",6.6,8092,Rahul Rawail
+tt0109555,nm0451321,3,actor,"[""Rahul Mehra""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Darr,Darr,1993,178,"Action,Drama,Romance",7.6,27567,Yash Chopra
+tt0109836,nm0000134,1,actor,"[""Creature""]",nm0000134,Robert De Niro,Hollywood,star,1943,Mary Shelley's Frankenstein,Mary Shelley's Frankenstein,1994,123,"Drama,Horror,Romance",6.3,64872,Kenneth Branagh
+tt0109836,nm0000134,2,actor,"[""Sharp Featured Man""]",nm0000134,Robert De Niro,Hollywood,star,1943,Mary Shelley's Frankenstein,Mary Shelley's Frankenstein,1994,123,"Drama,Horror,Romance",6.3,64872,Kenneth Branagh
+tt0110140,nm0000821,1,actor,"[""SSP Amar Nath Singh""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Insaniyat,Insaniyat,1994,180,"Action,Crime,Drama",3.0,378,Tony Juneja
+tt0110148,nm0000129,2,actor,"[""Lestat""]",nm0000129,Tom Cruise,Hollywood,star,1962,Interview with the Vampire: The Vampire Chronicles,Interview with the Vampire: The Vampire Chronicles,1994,123,"Drama,Fantasy,Horror",7.5,384734,Neil Jordan
+tt0110222,nm0451321,1,actor,"[""Sunil""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Kabhi Haan Kabhi Naa,Kabhi Haan Kabhi Naa,1994,158,"Comedy,Drama,Music",7.6,20623,Kundan Shah
+tt0112461,nm0000138,1,actor,"[""Jim Carroll""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,The Basketball Diaries,The Basketball Diaries,1995,102,"Biography,Crime,Drama",7.3,135798,Scott Kalvert
+tt0112641,nm0000134,1,actor,"[""Sam 'Ace' Rothstein""]",nm0000134,Robert De Niro,Hollywood,star,1943,Casino,Casino,1995,178,"Crime,Drama",8.2,633934,Martin Scorsese
+tt0112870,nm0451321,1,actor,"[""Raj Malhotra""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Dilwale Dulhania Le Jayenge,Dilwale Dulhania Le Jayenge,1995,181,"Drama,Romance",8.0,87608,Aditya Chopra
+tt0113277,nm0000199,1,actor,"[""Vincent Hanna""]",nm0000199,Al Pacino,Hollywood,star,1940,Heat,Heat,1995,170,"Action,Crime,Drama",8.3,828770,Michael Mann
+tt0113277,nm0000134,2,actor,"[""Neil McCauley""]",nm0000134,Robert De Niro,Hollywood,star,1943,Heat,Heat,1995,170,"Action,Crime,Drama",8.3,828770,Michael Mann
+tt0113526,nm0451321,3,actor,"[""Arjun Singh""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Karan Arjun,Karan Arjun,1995,175,"Action,Drama,Fantasy",6.8,18057,Rakesh Roshan
+tt0114031,nm0451321,1,actor,"[""Hero""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Oh Darling Yeh Hai India,Oh Darling Yeh Hai India,1995,160,Comedy,4.0,2179,Ketan Mehta
+tt0114214,nm0000138,4,actor,"[""Kid""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,The Quick and the Dead,The Quick and the Dead,1995,108,"Action,Drama,Romance",6.5,115937,Sam Raimi
+tt0114231,nm0451321,1,actor,"[""Ram Jaane""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Ram Jaane,Ram Jaane,1995,122,"Action,Crime,Drama",5.4,4871,Rajiv Mehra
+tt0114702,nm0000138,1,actor,"[""Arthur Rimbaud""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Total Eclipse,Total Eclipse,1995,111,"Biography,Drama,Romance",6.4,16818,Agnieszka Holland
+tt0114726,nm0451321,4,actor,"[""Romi Singh""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Trimurti,Trimurti,1995,187,"Action,Drama",4.9,3348,Mukul Anand
+tt0114726,nm0451321,5,actor,"[""Bholey""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Trimurti,Trimurti,1995,187,"Action,Drama",4.9,3348,Mukul Anand
+tt0114753,nm0000199,1,actor,"[""Grandpa""]",nm0000199,Al Pacino,Hollywood,star,1940,Two Bits,Two Bits,1995,85,"Comedy,Drama",6.1,3885,James Foley
+tt0115019,nm0747149,3,actor,"[""Krishna""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Yeh Majhdhaar,Yeh Majhdhaar,1995,139,"Drama,Romance",5.0,1485,Esmayeel Shroff
+tt0115042,nm0451321,3,actor,"[""Rahul Malhotra""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Zamaana Deewana,Zamaana Deewana,1995,162,"Action,Comedy,Drama",4.7,2394,Ramesh Sippy
+tt0115568,nm0451321,2,actor,"[""Arjun""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Army,Army,1996,153,"Action,Drama",4.4,2130,Raam Shetty
+tt0115907,nm0000199,1,actor,"[""Mayor John Pappas""]",nm0000199,Al Pacino,Hollywood,star,1940,City Hall,City Hall,1996,111,"Crime,Drama,Mystery",6.2,24738,Harold Becker
+tt0116277,nm0000134,1,actor,"[""Gil Renard""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Fan,The Fan,1996,116,"Action,Drama,Sport",5.9,56418,Tony Scott
+tt0116391,nm0310173,3,actor,"[""Nihal Singh""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Gang,Gang,2000,167,"Action,Crime,Drama",6.3,311,Mazhar Khan
+tt0116695,nm0000129,1,actor,"[""Jerry Maguire""]",nm0000129,Tom Cruise,Hollywood,star,1962,Jerry Maguire,Jerry Maguire,1996,139,"Comedy,Drama,Romance",7.3,319475,Cameron Crowe
+tt0116913,nm0000199,1,actor,"[""Richard III""]",nm0000199,Al Pacino,Hollywood,star,1940,Looking for Richard,Looking for Richard,1996,111,"Documentary,Drama",7.3,8964,Al Pacino
+tt0116999,nm0000138,2,actor,"[""Hank""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Marvin's Room,Marvin's Room,1996,98,Drama,6.7,32451,Jerry Zaks
+tt0116999,nm0000134,4,actor,"[""Dr. Wally""]",nm0000134,Robert De Niro,Hollywood,star,1943,Marvin's Room,Marvin's Room,1996,98,Drama,6.7,32451,Jerry Zaks
+tt0117060,nm0000129,1,actor,"[""Ethan Hunt""]",nm0000129,Tom Cruise,Hollywood,star,1962,Mission: Impossible,Mission: Impossible,1996,110,"Action,Adventure,Thriller",7.2,527564,Brian De Palma
+tt0117509,nm0000138,1,actor,"[""Romeo""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Romeo + Juliet,Romeo + Juliet,1996,120,"Drama,Romance",6.7,265731,Baz Luhrmann
+tt0117665,nm0000134,1,actor,"[""Father Bobby""]",nm0000134,Robert De Niro,Hollywood,star,1943,Sleepers,Sleepers,1996,147,"Crime,Drama,Thriller",7.5,261452,Barry Levinson
+tt0118673,nm0000821,1,actor,"[""Insp. Arjun Singh""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Bade Miyan Chote Miyan,Bade Miyan Chote Miyan,1998,140,"Action,Comedy,Musical",5.9,4106,David Dhawan
+tt0118673,nm0000821,2,actor,"[""Vijay Nigam (Bade Miyan)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Bade Miyan Chote Miyan,Bade Miyan Chote Miyan,1998,140,"Action,Comedy,Musical",5.9,4106,David Dhawan
+tt0118852,nm0000199,1,actor,"[""Harry Levine""]",nm0000199,Al Pacino,Hollywood,star,1940,Chinese Coffee,Chinese Coffee,2000,99,Drama,7.0,5152,Al Pacino
+tt0118887,nm0000134,4,actor,"[""Moe Tilden""]",nm0000134,Robert De Niro,Hollywood,star,1943,Cop Land,Cop Land,1997,105,"Crime,Drama,Thriller",7.0,118396,James Mangold
+tt0118971,nm0000199,2,actor,"[""John Milton""]",nm0000199,Al Pacino,Hollywood,star,1940,The Devil's Advocate,The Devil's Advocate,1997,144,"Drama,Fantasy,Mystery",7.5,456808,Taylor Hackford
+tt0118983,nm0451321,1,actor,"[""Rahul""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Dil To Pagal Hai,Dil To Pagal Hai,1997,180,"Comedy,Drama,Musical",7.0,27525,Yash Chopra
+tt0119004,nm0000138,4,actor,"[""Derek""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Don's Plum,Don's Plum,2001,89,"Comedy,Drama",5.5,5108,RD Robb
+tt0119008,nm0000199,1,actor,"[""Lefty""]",nm0000199,Al Pacino,Hollywood,star,1940,Donnie Brasco,Donnie Brasco,1997,127,"Biography,Crime,Drama",7.7,363874,Mike Newell
+tt0119223,nm0000134,6,actor,"[""Prisoner""]",nm0000134,Robert De Niro,Hollywood,star,1943,Great Expectations,Great Expectations,1998,111,"Drama,Romance",6.8,61377,Alfonso Cuarón
+tt0119223,nm0000134,7,actor,"[""Lustig""]",nm0000134,Robert De Niro,Hollywood,star,1943,Great Expectations,Great Expectations,1998,111,"Drama,Romance",6.8,61377,Alfonso Cuarón
+tt0119396,nm0000134,6,actor,"[""Louis Gara""]",nm0000134,Robert De Niro,Hollywood,star,1943,Jackie Brown,Jackie Brown,1997,154,"Crime,Drama,Thriller",7.5,411198,Quentin Tarantino
+tt0119721,nm0000821,1,actor,"[""Dr. Ram Prasad Ghayal""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Mrityudaata,Mrityudaata,1997,158,"Action,Drama,Musical",2.9,498,Mehul Kumar
+tt0119861,nm0451321,1,actor,"[""Arjun Saagar""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Pardes,Pardes,1997,191,"Drama,Musical,Romance",6.9,17506,Subhash Ghai
+tt0120338,nm0000138,1,actor,"[""Jack Dawson""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Titanic,Titanic,1997,194,"Drama,Romance",8.0,1424296,James Cameron
+tt0120533,nm0000138,3,actor,"[""Brandon Darrow""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Celebrity,Celebrity,1998,113,"Comedy,Drama",6.3,29017,Woody Allen
+tt0120540,nm0451321,1,actor,"[""Rahul Joshi""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Yes Boss,Yes Boss,1997,163,"Comedy,Drama,Musical",6.7,15395,Aziz Mirza
+tt0120663,nm0000129,1,actor,"[""Dr. William Harford""]",nm0000129,Tom Cruise,Hollywood,star,1962,Eyes Wide Shut,Eyes Wide Shut,1999,159,"Drama,Mystery,Thriller",7.5,448730,Stanley Kubrick
+tt0120744,nm0000138,1,actor,"[""King Louis""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,The Man in the Iron Mask,The Man in the Iron Mask,1998,132,"Action,Adventure,Drama",6.5,194028,Randall Wallace
+tt0120744,nm0000138,2,actor,"[""Phillippe""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,The Man in the Iron Mask,The Man in the Iron Mask,1998,132,"Action,Adventure,Drama",6.5,194028,Randall Wallace
+tt0120755,nm0000129,1,actor,"[""Ethan Hunt""]",nm0000129,Tom Cruise,Hollywood,star,1962,Mission: Impossible II,Mission: Impossible II,2000,123,"Action,Adventure,Thriller",6.1,421500,John Woo
+tt0120885,nm0000134,2,actor,"[""Conrad Brean""]",nm0000134,Robert De Niro,Hollywood,star,1943,Wag the Dog,Wag the Dog,1997,97,"Comedy,Drama",7.1,95048,Barry Levinson
+tt0121765,nm0159789,1,actor,"[""Anakin Skywalker""]",nm0159789,Hayden Christensen,Hollywood,comparison,1981,Star Wars: Episode II - Attack of the Clones,Star Wars: Episode II - Attack of the Clones,2002,142,"Action,Adventure,Fantasy",6.6,838034,George Lucas
+tt0121766,nm0159789,1,actor,"[""Anakin Skywalker""]",nm0159789,Hayden Christensen,Hollywood,comparison,1981,Star Wars: Episode III - Revenge of the Sith,Star Wars: Episode III - Revenge of the Sith,2005,140,"Action,Adventure,Fantasy",7.7,941511,George Lucas
+tt0122690,nm0000134,1,actor,"[""Sam""]",nm0000134,Robert De Niro,Hollywood,star,1943,Ronin,Ronin,1998,122,"Action,Crime,Thriller",7.2,211579,John Frankenheimer
+tt0122933,nm0000134,1,actor,"[""Paul Vitti""]",nm0000134,Robert De Niro,Hollywood,star,1943,Analyze This,Analyze This,1999,103,"Comedy,Crime",6.7,171628,Harold Ramis
+tt0126234,nm0451321,2,actor,"[""Sunder Srivastava""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Chamatkar,Chamatkar,1992,171,"Comedy,Drama,Fantasy",6.5,7980,Rajiv Mehra
+tt0126871,nm0451321,3,actor,"[""Raja Sahai""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Deewana,Deewana,1992,185,"Action,Comedy,Drama",6.7,8225,Raj Kanwar
+tt0131704,nm0000134,1,actor,"[""Fearless Leader""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Adventures of Rocky & Bullwinkle,The Adventures of Rocky and Bullwinkle,2000,92,"Adventure,Comedy,Family",4.3,22190,Des McAnuff
+tt0136153,nm0451321,1,actor,"[""Vikram""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,English Babu Desi Mem,English Babu Desi Mem,1996,170,"Comedy,Drama,Musical",4.6,2996,Praveen Nischol
+tt0136153,nm0451321,2,actor,"[""Hari""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,English Babu Desi Mem,English Babu Desi Mem,1996,170,"Comedy,Drama,Musical",4.6,2996,Praveen Nischol
+tt0136153,nm0451321,3,actor,"[""Gopal Mayur""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,English Babu Desi Mem,English Babu Desi Mem,1996,170,"Comedy,Drama,Musical",4.6,2996,Praveen Nischol
+tt0136352,nm0451321,1,actor,"[""Shanker""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Koyla,Koyla,1997,166,"Action,Drama,Musical",6.2,10953,Rakesh Roshan
+tt0137100,nm0451321,4,actor,"[""Lalit""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Maya,Maya Memsaab,1993,130,"Drama,Mystery,Romance",5.3,2612,Ketan Mehta
+tt0140352,nm0000199,2,actor,"[""Lowell Bergman""]",nm0000199,Al Pacino,Hollywood,star,1940,The Insider,The Insider,1999,157,"Biography,Drama,History",7.8,194732,Michael Mann
+tt0146838,nm0000199,1,actor,"[""Tony D'Amato""]",nm0000199,Al Pacino,Hollywood,star,1940,Any Given Sunday,Any Given Sunday,1999,162,"Drama,Sport",6.9,133025,Oliver Stone
+tt0149573,nm0747149,1,actor,"[""Rahul Roy""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Aashiqui,Aashiqui,1990,152,"Drama,Musical,Romance",6.3,2371,Mahesh Bhatt
+tt0151150,nm0451321,1,actor,"[""Max 'Maxie' Dias""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Josh,Josh,2000,162,"Action,Drama,Musical",6.1,12014,Mansoor Khan
+tt0155711,nm0000134,1,actor,"[""Walt Koontz""]",nm0000134,Robert De Niro,Hollywood,star,1943,Flawless,Flawless,1999,112,"Crime,Drama",6.4,21470,Joel Schumacher
+tt0155840,nm0310173,1,actor,"[""Viju""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Lovers,Lovers,1983,,"Comedy,Drama,Romance",5.0,48,Bharathiraja
+tt0156256,nm0310173,7,actor,"[""Akshay""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Aaj,Aaj,1987,116,Drama,4.6,323,Mahesh Bhatt
+tt0156658,nm0747149,1,actor,"[""Vikram 'Vicki' Chauhan""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Junoon,Junoon,1992,123,"Drama,Horror,Musical",5.6,785,Mahesh Bhatt
+tt0156891,nm0747149,2,actor,"[""Rahul""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Phir Teri Kahani Yaad Aayee,Phir Teri Kahani Yaad Aayee,1993,105,"Drama,Romance",5.9,367,Mahesh Bhatt
+tt0163978,nm0000138,1,actor,"[""Richard""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,The Beach,The Beach,2000,119,"Adventure,Drama,Romance",6.6,273091,Danny Boyle
+tt0164538,nm0451321,1,actor,"[""Amarkanth Varma""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Dil Se..,Dil Se..,1998,163,"Drama,Romance",7.5,34017,Mani Ratnam
+tt0164550,nm0451321,1,actor,"[""Bablu Chaudhary""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Duplicate,Duplicate,1998,164,"Action,Comedy,Crime",5.6,9527,Mahesh Bhatt
+tt0164550,nm0451321,2,actor,"[""Manu Dada""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Duplicate,Duplicate,1998,164,"Action,Comedy,Crime",5.6,9527,Mahesh Bhatt
+tt0166277,nm0000134,9,self,"[""Self""]",nm0000134,Robert De Niro,Hollywood,star,1943,Movies Are My Life,Movies Are My Life,1978,60,Documentary,6.8,70,Peter Hayden
+tt0172234,nm0451321,2,actor,"[""Roop Singh Rathod""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Chaahat,Chaahat,1996,151,"Drama,Romance",5.5,3649,Mahesh Bhatt
+tt0172509,nm0310173,1,actor,"[""Sanjeev Kamat""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Goonj,Goonj,1989,142,"Action,Crime,Drama",6.0,67,Jalal Agha
+tt0172519,nm0451321,4,actor,"[""Guddu Bahadur""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Guddu,Guddu,1995,160,"Drama,Romance",4.1,2781,Prem Lalwani
+tt0172684,nm0451321,1,actor,"[""Rahul Khanna""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Kuch Kuch Hota Hai,Kuch Kuch Hota Hai,1998,185,"Comedy,Drama,Musical",7.5,64033,Karan Johar
+tt0172704,nm0000821,1,actor,"[""Dual Role (Lal 'Baadshah' Singh & Ranbhir Singh)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Lal Baadshah,Lal Baadshah,1999,180,"Action,Crime,Drama",3.4,804,K.C. Bokadia
+tt0172761,nm0000821,1,actor,"[""Major Jasbir Singh Rana""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Major Saab,Major Saab,1998,165,"Action,Drama,Romance",5.3,2491,Tinnu Anand
+tt0173102,nm0451321,1,actor,"[""Raj Mathur 'Raju'""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Raju Ban Gaya Gentleman,Raju Ban Gaya Gentleman,1992,152,"Comedy,Drama,Musical",6.7,9008,Aziz Mirza
+tt0175844,nm0000134,1,self,"[""Self - Narrator""]",nm0000134,Robert De Niro,Hollywood,star,1943,Lenny Bruce: Swear to Tell the Truth,Lenny Bruce: Swear to Tell the Truth,1998,100,"Biography,Comedy,Documentary",7.8,641,Robert B. Weide
+tt0175880,nm0000129,1,actor,"[""Frank T.J. Mackey""]",nm0000129,Tom Cruise,Hollywood,star,1962,Magnolia,Magnolia,1999,188,Drama,8.0,356933,Paul Thomas Anderson
+tt0179626,nm0000134,1,actor,"[""Eddie Flemming""]",nm0000134,Robert De Niro,Hollywood,star,1943,15 Minutes,15 Minutes,2001,120,"Action,Crime,Drama",6.1,54192,John Herzfeld
+tt0181689,nm0000129,1,actor,"[""Chief John Anderton""]",nm0000129,Tom Cruise,Hollywood,star,1962,Minority Report,Minority Report,2002,145,"Action,Crime,Mystery",7.6,632223,Steven Spielberg
+tt0203019,nm0000134,2,actor,"[""Billy Sunday""]",nm0000134,Robert De Niro,Hollywood,star,1943,Men of Honor,Men of Honor,2000,129,"Biography,Drama",7.2,132419,George Tillman Jr.
+tt0207341,nm0000821,8,self,"[""Self - Guest Appearence""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Biwi No. 1,Biwi No. 1,1999,159,"Comedy,Drama,Romance",5.7,7183,David Dhawan
+tt0207513,nm0000821,1,actor,"[""Kabeera""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Hindustan Ki Kasam,Hindustan Ki Kasam,1999,146,"Action,Drama",3.5,738,Veeru Devgan
+tt0211933,nm0159789,1,actor,"[""Clay Beresford""]",nm0159789,Hayden Christensen,Hollywood,comparison,1981,Awake,Awake,2007,84,"Crime,Drama,Mystery",6.5,90256,Joby Harold
+tt0211934,nm0451321,1,actor,"[""Raj 'Baadshah'""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Baadshah,Baadshah,1999,175,"Action,Comedy,Crime",6.9,22447,"Abbas Alibhai Burmawalla, Mastan Alibhai Burmawalla"
+tt0212338,nm0000134,2,actor,"[""Jack Byrnes""]",nm0000134,Robert De Niro,Hollywood,star,1943,Meet the Parents,Meet the Parents,2000,108,"Comedy,Romance",7.0,387677,Jay Roach
+tt0213449,nm0000821,1,self,"[""Self""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Ameer Aadmi Ghareeb Aadmi,Ameer Aadmi Ghareeb Aadmi,1985,,Drama,5.2,35,Amjad Khan
+tt0213775,nm0000821,1,actor,"[""Col. Balbir Singh Sodi - aka Devraj Hathoda""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Kohram,Kohram,1999,150,"Action,Comedy,Drama",5.4,857,Mehul Kumar
+tt0213775,nm0000821,2,actor,"[""Dada Bhai""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Kohram,Kohram,1999,150,"Action,Comedy,Drama",5.4,857,Mehul Kumar
+tt0213890,nm0000821,1,actor,"[""Principal Narayan Shankar""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Mohabbatein,Mohabbatein,2000,216,"Drama,Musical,Romance",7.1,38360,Aditya Chopra
+tt0213890,nm0451321,2,actor,"[""Raj Aryan Malhotra""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Mohabbatein,Mohabbatein,2000,216,"Drama,Musical,Romance",7.1,38360,Aditya Chopra
+tt0214178,nm0000821,1,actor,"[""Bhanupratap Singh""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Sooryavansham,Sooryavansham,1999,168,"Action,Drama",6.4,4971,"E.V.V. Satyanarayana, Pranavanand"
+tt0214178,nm0000821,2,actor,"[""Heera Singh""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Sooryavansham,Sooryavansham,1999,168,"Action,Drama",6.4,4971,"E.V.V. Satyanarayana, Pranavanand"
+tt0214591,nm0000821,1,self,"[""Self""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Cinema Cinema,Cinema Cinema,1979,138,Documentary,6.9,49,Krishna Shah
+tt0217505,nm0000138,1,actor,"[""Amsterdam Vallon""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Gangs of New York,Gangs of New York,2002,167,"Crime,Drama",7.5,514415,Martin Scorsese
+tt0221982,nm0451321,12,actor,"[""Shahrukh""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Gaja Gamini,Gaja Gamini,2000,122,"Drama,Fantasy",4.4,856,M.F. Hussain
+tt0222012,nm0451321,2,actor,"[""Amjad Ali Khan""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Hey Ram,Hey Ram,2000,186,"Crime,Drama,History",8.0,15444,Kamal Haasan
+tt0222024,nm0451321,1,actor,"[""Gopal""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Hum Tumhare Hain Sanam,Hum Tumhare Hain Sanam,2002,174,"Comedy,Drama,Romance",5.4,8626,"K.S. Adiyaman, Sanjay Singh"
+tt0222270,nm0451321,1,actor,"[""Ajay Bakshi""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Phir Bhi Dil Hai Hindustani,Phir Bhi Dil Hai Hindustani,2000,160,"Comedy,Drama,Musical",6.2,9630,Aziz Mirza
+tt0227194,nm0451321,1,actor,"[""Arun Verma""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,One 2 Ka 4,One 2 Ka 4,2001,169,"Action,Crime,Drama",5.5,6294,Shashilal K. Nair
+tt0227445,nm0000134,1,actor,"[""Nick""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Score,The Score,2001,124,"Crime,Drama,Thriller",6.8,146643,Frank Oz
+tt0233182,nm0310173,1,actor,"[""Ajay Kumar (Birju's brother)""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,All Rounder,All Rounder,1984,128,"Action,Drama",5.0,48,Mohan Kumar
+tt0234141,nm0310173,1,actor,"[""Bunty Mehra""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Love Story,Love Story,1981,161,"Drama,Musical,Romance",6.4,488,"Rajendra Kumar Tuli, Rahul Rawail"
+tt0238936,nm0451321,1,actor,"[""Devdas Mukherji""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Devdas,Devdas,2002,185,"Drama,Musical,Romance",7.6,53393,Sanjay Leela Bhansali
+tt0248126,nm0451321,1,actor,"[""Rahul Raichand""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Kabhi Khushi Kabhie Gham...,Kabhi Khushi Kabhie Gham...,2001,210,"Drama,Musical,Romance",7.5,64634,Karan Johar
+tt0248126,nm0000821,3,actor,"[""Yashvardhan Raichand""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Kabhi Khushi Kabhie Gham...,Kabhi Khushi Kabhie Gham...,2001,210,"Drama,Musical,Romance",7.5,64634,Karan Johar
+tt0249371,nm0451321,1,actor,"[""Asoka""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Asoka,Asoka,2001,180,"Action,Biography,Drama",6.4,16484,Santosh Sivan
+tt0249986,nm0310173,1,actor,"[""Dev Kumar Verma""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Star,Star,1982,129,"Drama,Musical",7.3,85,Vinod Pande
+tt0258153,nm0000199,1,actor,"[""Viktor Taransky""]",nm0000199,Al Pacino,Hollywood,star,1940,S1m0ne,S1m0ne,2002,117,"Comedy,Drama,Sci-Fi",6.1,64856,Andrew Niccol
+tt0259711,nm0000129,1,actor,"[""David Aames""]",nm0000129,Tom Cruise,Hollywood,star,1962,Vanilla Sky,Vanilla Sky,2001,136,"Fantasy,Mystery,Romance",6.9,314721,Cameron Crowe
+tt0264464,nm0000138,1,actor,"[""Frank Abagnale Jr.""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Catch Me If You Can,Catch Me If You Can,2002,141,"Biography,Crime,Drama",8.1,1279527,Steven Spielberg
+tt0264796,nm0159789,1,actor,"[""Sam Monroe""]",nm0159789,Hayden Christensen,Hollywood,comparison,1981,Life as a House,Life as a House,2001,125,Drama,7.4,47802,Irwin Winkler
+tt0266832,nm0000821,7,actor,"[""Narrator""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Espousal,Parinay,1974,,"Action,Drama",5.6,37,Kantilal Rathod
+tt0267742,nm0747149,3,actor,"[""Akash""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Megha,Megha,1996,,Romance,4.0,80,Mohanji Prasad
+tt0268585,nm0310173,2,actor,"[""Amar""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Romance,Romance,1983,,Romance,6.4,56,Ramanand Sagar
+tt0269095,nm0000134,1,actor,"[""Vincent LaMarca""]",nm0000134,Robert De Niro,Hollywood,star,1943,City by the Sea,City by the Sea,2002,108,"Crime,Drama,Mystery",6.1,28066,Michael Caton-Jones
+tt0274711,nm0000199,1,actor,"[""Eli Wurman""]",nm0000199,Al Pacino,Hollywood,star,1940,People I Know,People I Know,2002,100,"Crime,Drama,Mystery",5.4,12413,Daniel Algrant
+tt0278504,nm0000199,1,actor,"[""Will Dormer""]",nm0000199,Al Pacino,Hollywood,star,1940,Insomnia,Insomnia,2002,118,"Drama,Mystery,Thriller",7.2,355622,Christopher Nolan
+tt0284083,nm0000821,1,actor,"[""Vijay Kapoor""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Bond of Love,Ek Rishtaa: The Bond of Love,2001,174,Drama,5.2,2032,Suneel Darshan
+tt0284490,nm0000134,1,actor,"[""Mitch Preston""]",nm0000134,Robert De Niro,Hollywood,star,1943,Showtime,Showtime,2002,95,"Action,Comedy,Crime",5.6,67764,Tom Dey
+tt0286421,nm0747149,4,actor,"[""Vijay Nanda""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Achanak,Achanak,1998,160,"Action,Mystery,Thriller",4.3,362,Naresh Malhotra
+tt0286683,nm0000821,9,actor,"[""Narrator""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Hero Hindustani,Hero Hindustani,1998,152,"Action,Comedy,Drama",4.9,433,Aziz Sejawal
+tt0289845,nm0000821,1,actor,"[""Insp. Manu Verma""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Aks,Aks,2001,184,"Action,Crime,Horror",5.8,1931,Rakeysh Omprakash Mehra
+tt0289848,nm0000134,1,actor,"[""Paul Vitti""]",nm0000134,Robert De Niro,Hollywood,star,1943,Analyze That,Analyze That,2002,96,"Comedy,Crime",5.9,94078,Harold Ramis
+tt0290002,nm0000134,2,actor,"[""Jack Byrnes""]",nm0000134,Robert De Niro,Hollywood,star,1943,Meet the Fockers,Meet the Fockers,2004,115,"Comedy,Romance",6.4,308173,Jay Roach
+tt0290296,nm0000129,1,actor,"[""Narrator""]",nm0000129,Tom Cruise,Hollywood,star,1962,Space Station 3D,Space Station 3D,2002,47,Documentary,7.4,1829,Toni Myers
+tt0292506,nm0000199,1,actor,"[""Walter Burke""]",nm0000199,Al Pacino,Hollywood,star,1940,The Recruit,The Recruit,2003,115,"Action,Thriller",6.6,148896,Roger Donaldson
+tt0294662,nm0000821,1,actor,"[""Yashvardhan 'Major' Rampal""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Kaante,Kaante,2002,150,"Action,Crime,Drama",6.6,5888,Sanjay Gupta
+tt0294662,nm0310173,6,actor,"[""Anand 'Andy' Mathur""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Kaante,Kaante,2002,150,"Action,Crime,Drama",6.6,5888,Sanjay Gupta
+tt0296535,nm0000821,6,self,"[""Self""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Bollywood Bound,Bollywood Bound,2002,88,Documentary,6.1,920,Nisha Pahuja
+tt0296535,nm0451321,10,self,"[""Self""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Bollywood Bound,Bollywood Bound,2002,88,Documentary,6.1,920,Nisha Pahuja
+tt0306434,nm0000821,1,actor,"[""Vijay Singh Rajput""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Aankhen,Aankhen,2002,165,"Crime,Drama,Thriller",7.4,15075,Vipul Amrutlal Shah
+tt0307453,nm0000134,2,actor,"[""Don Lino""]",nm0000134,Robert De Niro,Hollywood,star,1943,Shark Tale,Shark Tale,2004,90,"Adventure,Animation,Comedy",6.0,218018,"Bibo Bergeron, Vicky Jenson, Rob Letterman"
+tt0312305,nm0159789,4,actor,"[""Jammer""]",nm0159789,Hayden Christensen,Hollywood,comparison,1981,Quantum Quest: A Cassini Space Odyssey,Quantum Quest: A Cassini Space Odyssey,2010,50,"Adventure,Animation,Sci-Fi",5.1,502,"Harry 'Doc' Kloor, Daniel St. Pierre"
+tt0315642,nm0000821,1,actor,"[""Pandit Omkarnath Dhar""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Wazir,Wazir,2016,103,"Action,Crime,Drama",7.1,21023,Bejoy Nambiar
+tt0317919,nm0000129,1,actor,"[""Ethan Hunt""]",nm0000129,Tom Cruise,Hollywood,star,1962,Mission: Impossible III,Mission: Impossible III,2006,126,"Action,Adventure,Thriller",6.9,431734,J.J. Abrams
+tt0318562,nm0747149,1,actor,,nm0747149,Rahul Roy,Bollywood,comparison,1966,Phir Kabhi,Phir Kabhi,1999,145,"Drama,Family",,,Balwant Dullat
+tt0320097,nm0000821,1,actor,"[""Dr. Rastogi""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Hum Kisi Se Kum Nahin,Hum Kisi Se Kum Nahin,2002,161,"Action,Comedy,Drama",4.3,1768,David Dhawan
+tt0323013,nm0000821,3,actor,"[""Col. Sunil Damle""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Lakshya,Lakshya,2004,186,"Action,Drama,Romance",7.8,28701,Farhan Akhtar
+tt0323944,nm0159789,1,actor,"[""Stephen Glass""]",nm0159789,Hayden Christensen,Hollywood,comparison,1981,Shattered Glass,Shattered Glass,2003,94,"Drama,History",7.1,40669,Billy Ray
+tt0325710,nm0000129,1,actor,"[""Nathan Algren""]",nm0000129,Tom Cruise,Hollywood,star,1962,The Last Samurai,The Last Samurai,2003,154,"Action,Drama",7.8,516706,Edward Zwick
+tt0330082,nm0000821,1,actor,"[""Bade Mia""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Boom,Boom,2003,100,"Crime,Thriller",2.3,1654,Kaizad Gustad
+tt0330843,nm0451321,3,actor,"[""Yeshwant Rao""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Saathiya,Saathiya,2002,138,"Drama,Family,Romance",6.8,9760,Shaad Ali
+tt0331639,nm0451321,5,actor,"[""Jaisingh (Drifter)""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Shakthi: The Power,Shakthi: The Power,2002,170,"Action,Drama,Thriller",6.1,5874,Krishna Vamsi
+tt0331851,nm0000821,1,actor,"[""Dr. Siddharth Sinha""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Armaan,Armaan,2003,158,"Drama,Family,Romance",5.3,1294,Honey Irani
+tt0335121,nm0000134,1,actor,"[""Richard Wells""]",nm0000134,Robert De Niro,Hollywood,star,1943,Godsend,Godsend,2004,102,"Action,Drama,Fantasy",4.8,27531,Nick Hamm
+tt0337578,nm0000821,1,actor,"[""Raj Malhotra""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Baghban,Baghban,2003,181,"Drama,Romance",7.4,19420,"Ravi Chopra, Ramesh r Sharma"
+tt0338751,nm0000138,1,actor,"[""Howard Hughes""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,The Aviator,The Aviator,2004,170,"Biography,Drama",7.5,416316,Martin Scorsese
+tt0339825,nm0747149,4,actor,"[""Vijay""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Tune Mera Dil Le Liyaa,Tune Mera Dil Le Liyaa,2000,155,"Drama,Family,Romance",3.7,24,B.B. Bhalla
+tt0343737,nm0000134,3,actor,"[""Bill Sullivan""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Good Shepherd,The Good Shepherd,2006,167,"Drama,History,Thriller",6.7,113959,Robert De Niro
+tt0346172,nm0000821,1,actor,"[""Shiv Shankar""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Zamaanat: And Justice for All,Zamaanat: And Justice for All,2025,,"Drama,Family,Mystery",3.4,441,S. Ramanathan
+tt0346723,nm0451321,1,actor,"[""Raj Mathur""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Chalte Chalte,Chalte Chalte,2003,167,"Drama,Romance",6.5,18027,Aziz Mirza
+tt0347304,nm0451321,2,actor,"[""Aman Mathur""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Kal Ho Naa Ho,Kal Ho Naa Ho,2003,186,"Comedy,Drama,Musical",7.9,83310,Nikkhil Advani
+tt0347332,nm0000821,1,actor,"[""DCP Anant Kumar Shrivastav""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Khakee,Khakee,2004,174,"Action,Crime,Drama",7.4,17765,Rajkumar Santoshi
+tt0347473,nm0451321,1,actor,"[""Maj. Ram Prasad Sharma""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Main Hoon Na,Main Hoon Na,2004,182,"Action,Comedy,Drama",7.1,45896,Farah Khan
+tt0348656,nm0000821,4,actor,"[""Narrator""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Khushi,Khushi,2002,161,"Action,Comedy,Drama",4.2,1944,"S.J. Suryah, Sunil Kumar Agrawal"
+tt0349703,nm0000821,1,actor,"[""Raj Chauhan (Uncle)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Look What's Happened Now,Kyun! Ho Gaya Na...,2004,165,"Comedy,Drama,Romance",4.4,2063,Samir Karnik
+tt0356443,nm0000134,2,actor,"[""Archbishop of Peru""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Bridge of San Luis Rey,The Bridge of San Luis Rey,2004,120,"Drama,History,Romance",5.0,3968,Mary McGuckian
+tt0359443,nm0310173,1,actor,"[""Thakur Pawan Kumar Singh""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Hum Hain Lajawaab,Hum Hain Lajawaab,1984,,"Action,Comedy,Drama",4.8,36,Mohan Segal
+tt0364303,nm0000821,1,actor,"[""JCP Dev Pratap Singh""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Dev,Dev,2004,172,Drama,6.6,1585,Govind Nihalani
+tt0366985,nm0000821,7,actor,"[""Narrator""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Rudraksh,Rudraksh,2004,143,"Action,Drama,Fantasy",2.8,1582,Mani Shankar
+tt0367110,nm0451321,1,actor,"[""Mohan Bhargava""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Swades,"Swades: We, the People",2004,189,"Drama,Musical",8.2,108115,Ashutosh Gowariker
+tt0369339,nm0000129,1,actor,"[""Vincent""]",nm0000129,Tom Cruise,Hollywood,star,1962,Collateral,Collateral,2004,120,"Action,Crime,Drama",7.5,478932,Michael Mann
+tt0375611,nm0000821,1,actor,"[""Debraj Sahai""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Black,Black,2005,122,Drama,8.1,37931,Sanjay Leela Bhansali
+tt0377340,nm0000821,1,actor,"[""Dr. Ranveer Malhotra""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Aetbaar,Aetbaar,2004,152,"Drama,Musical,Thriller",4.7,1295,Vikram Bhatt
+tt0378694,nm0000821,1,actor,,nm0000821,Amitabh Bachchan,Bollywood,star,1942,Sadhu Sant,Sadhu Sant,1991,,Drama,4.0,27,Prakash Mehra
+tt0379889,nm0000199,1,actor,"[""Shylock""]",nm0000199,Al Pacino,Hollywood,star,1940,The Merchant of Venice,The Merchant of Venice,2004,131,"Drama,Romance",7.0,40481,Michael Radford
+tt0382077,nm0000134,1,actor,"[""David Callaway""]",nm0000134,Robert De Niro,Hollywood,star,1943,Hide and Seek,Hide and Seek,2005,101,"Horror,Mystery",6.0,94178,John Polson
+tt0382528,nm0310173,2,actor,,nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Albela,Albela,1986,,"Action,Romance",,,Ravi Tandon
+tt0384074,nm0310173,4,actor,"[""Bunty D'Mello""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Ek Se Bhale Do,Ek Se Bhale Do,1985,,"Action,Comedy,Drama",6.3,39,S.V. Rajendra Singh Babu
+tt0385351,nm0451321,1,actor,"[""Dushant""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Yeh Lamhe Judaai Ke,Yeh Lamhe Judaai Ke,2004,188,"Drama,Mystery,Romance",3.1,2091,"Pavan Kaul, Birendra Nath Tiwari"
+tt0385655,nm0310173,1,actor,"[""Vijay 'Chhotu' 'Munna' Sahni""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Dil Tujhko Diya,Dil Tujhko Diya,1987,127,Romance,5.5,35,Rakesh Kumar
+tt0387989,nm0000821,1,actor,"[""Maj. Ranvir Kaul""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Let's Bring Our Heroes Home,Deewaar: Let's Bring Our Heroes Home,2004,163,"Action,Drama,Thriller",6.0,1793,"Milan Luthria, Rajeev Jhaveri"
+tt0388197,nm0451321,1,self,"[""Self""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Larger Than Life,Larger Than Life,2003,78,Documentary,6.2,902,Helle Ryslinge
+tt0388403,nm0000821,1,actor,"[""Military Officer""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Shanakht,Shanakht,1989,,Drama,4.4,31,Tinnu Anand
+tt0390614,nm0000821,1,actor,"[""Ishwarchand Thakur""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Waqt: The Race Against Time,Waqt: The Race Against Time,2005,153,"Comedy,Drama,Family",6.8,14627,Vipul Amrutlal Shah
+tt0395557,nm0747149,1,actor,,nm0747149,Rahul Roy,Bollywood,comparison,1966,Ghazab Tamasha,Ghazab Tamasha,1992,144,"Comedy,Romance",5.8,49,Ranjeet Bedi
+tt0397882,nm0000821,1,actor,"[""Major General Amarjeet Singh""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Ab Tumhare Hawale Watan Saathiyo,Ab Tumhare Hawale Watan Saathiyo,2004,193,"Action,Drama,War",4.6,2033,"Anil Sharma, Sanjay Sharma"
+tt0399530,nm0747149,2,actor,"[""Avinash 'Avi' Saxena""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Pyaar Ka Saaya,Pyaar Ka Saaya,1991,,Drama,4.2,124,Vinod K. Verma
+tt0399530,nm0747149,3,actor,"[""Rakesh A. Saxena""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Pyaar Ka Saaya,Pyaar Ka Saaya,1991,,Drama,4.2,124,Vinod K. Verma
+tt0400365,nm0747149,1,actor,"[""Rahul""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Dilwale Kabhi Na Hare,Dilwale Kabhi Na Hare,1992,210,Romance,5.8,29,V. Menon
+tt0405024,nm0000821,1,actor,"[""Major Frank John Williams""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Hum Kaun Hai?,Hum Kaun Hai?,2004,119,"Drama,Horror,Mystery",3.7,431,Ravi Sharma Shankar
+tt0405024,nm0000821,2,actor,"[""Frank James Williams (Special Appearance)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Hum Kaun Hai?,Hum Kaun Hai?,2004,119,"Drama,Horror,Mystery",3.7,431,Ravi Sharma Shankar
+tt0407304,nm0000129,1,actor,"[""Ray""]",nm0000129,Tom Cruise,Hollywood,star,1962,War of the Worlds,War of the Worlds,2005,117,"Action,Adventure,Sci-Fi",6.6,518851,Steven Spielberg
+tt0407887,nm0000138,1,actor,"[""Billy""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,The Departed,The Departed,2006,151,"Crime,Drama,Thriller",8.5,1595849,Martin Scorsese
+tt0411061,nm0000199,1,actor,"[""Jack Gramm""]",nm0000199,Al Pacino,Hollywood,star,1940,88 Minutes,88 Minutes,2007,108,"Crime,Drama,Mystery",5.9,80989,Jon Avnet
+tt0417217,nm0000199,2,actor,"[""Walter""]",nm0000199,Al Pacino,Hollywood,star,1940,Two for the Money,Two for the Money,2005,122,"Crime,Drama,Sport",6.3,55828,D.J. Caruso
+tt0419468,nm0000821,1,actor,"[""Balraj Kapoor""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Baabul,Baabul,2006,169,"Drama,Family,Romance",5.4,3928,Ravi Chopra
+tt0420304,nm0000821,1,actor,"[""Vidhyadar Ramkrishna Patwardhan""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Viruddh... Family Comes First,Viruddh... Family Comes First,2005,132,"Drama,Family",7.0,2336,Mahesh Manjrekar
+tt0420332,nm0451321,1,actor,"[""Veer Pratap Singh""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Veer Zaara,Veer-Zaara,2004,192,"Drama,Family,Musical",7.8,67900,Yash Chopra
+tt0420332,nm0000821,8,actor,"[""Chaudhary Sumer Singh""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Veer Zaara,Veer-Zaara,2004,192,"Drama,Family,Musical",7.8,67900,Yash Chopra
+tt0424774,nm1210124,7,actor,"[""Sharkboy""]",nm1210124,Taylor Lautner,Hollywood,comparison,1992,The Adventures of Sharkboy and Lavagirl 3-D,The Adventures of Sharkboy and Lavagirl in 3-D,2005,93,"Action,Adventure,Comedy",3.9,47753,Robert Rodriguez
+tt0425459,nm0310173,1,actor,,nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Siyasat,Siyasat,1992,,"Action,Drama",5.4,15,Sukhwant Dhadda
+tt0425531,nm0310173,1,actor,"[""Tony""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Teri Kasam,Teri Kasam,1982,195,Romance,6.6,75,A.C. Trilogchander
+tt0428609,nm0310173,1,actor,"[""Laxman""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Guiana 1838,Guiana 1838,2004,120,Drama,7.0,85,Rohit Jagessar
+tt0429541,nm0747149,3,actor,"[""Anwar""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Afsana Dilwalon Ka,Afsana Dilwalon Ka,2001,195,"Drama,Romance",3.6,1055,J. Om Prakash
+tt0432047,nm0000821,1,actor,"[""Subhash Nagre 'Sarkar'""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Sarkar,Sarkar,2005,124,"Crime,Drama",7.6,19106,Ram Gopal Varma
+tt0432402,nm0159789,3,actor,"[""Musician""]",nm0159789,Hayden Christensen,Hollywood,comparison,1981,Factory Girl,Factory Girl,2006,90,"Biography,Drama",6.4,23156,George Hickenlooper
+tt0437182,nm0000821,1,actor,"[""Virendra 'Viren' Sahi""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Family: Ties of Blood,Family: Ties of Blood,2006,150,"Action,Crime,Drama",5.6,2141,Rajkumar Santoshi
+tt0437954,nm0159789,1,actor,"[""Lorenzo""]",nm0159789,Hayden Christensen,Hollywood,comparison,1981,Virgin Territory,Virgin Territory,2007,97,"Adventure,Comedy,Romance",4.7,10425,David Leland
+tt0442764,nm0000821,1,actor,"[""Shekhar Sinha""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Dil Jo Bhi Kahey...,Dil Jo Bhi Kahey...,2005,144,"Drama,Romance",4.7,409,Romesh Sharma
+tt0448206,nm0000821,3,actor,"[""DCP Dashrath Singh""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Bunty Aur Babli,Bunty Aur Babli,2005,170,"Comedy,Drama,Romance",6.3,9406,Shaad Ali
+tt0449999,nm0451321,1,actor,"[""Dev Saran""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Kabhi Alvida Naa Kehna,Kabhi Alvida Naa Kehna,2006,193,"Drama,Romance",6.1,25381,Karan Johar
+tt0449999,nm0000821,3,actor,"[""Samarjit Talwar""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Kabhi Alvida Naa Kehna,Kabhi Alvida Naa Kehna,2006,193,"Drama,Romance",6.1,25381,Karan Johar
+tt0450259,nm0000138,1,actor,"[""Danny Archer""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Blood Diamond,Blood Diamond,2006,143,"Adventure,Drama,Thriller",8.0,636339,Edward Zwick
+tt0451850,nm0451321,1,actor,"[""Kishan Laal""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Paheli,Paheli,2005,140,"Comedy,Drama,Fantasy",6.4,15432,Amol Palekar
+tt0451850,nm0451321,2,actor,"[""Prem The Ghost (Dual Role)""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Paheli,Paheli,2005,140,"Comedy,Drama,Fantasy",6.4,15432,Amol Palekar
+tt0451850,nm0000821,7,actor,"[""The Shepherd (Special Appearance)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Paheli,Paheli,2005,140,"Comedy,Drama,Fantasy",6.4,15432,Amol Palekar
+tt0452598,nm1210124,9,actor,"[""Eliot Murtaugh""]",nm1210124,Taylor Lautner,Hollywood,comparison,1992,Cheaper by the Dozen 2,Cheaper by the Dozen 2,2005,94,"Adventure,Comedy,Family",5.6,68255,Adam Shankman
+tt0453046,nm0000134,3,self,"[""Self""]",nm0000134,Robert De Niro,Hollywood,star,1943,Elia Kazan: An Outsider,Elia Kazan an Outsider,1982,56,Documentary,7.0,123,Annie Tresgot
+tt0453367,nm0747149,3,actor,"[""Vijay""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Game,Game,1993,131,"Action,Crime,Drama",5.3,76,Anil Mattoo
+tt0455323,nm0000134,2,actor,"[""Jonathan Flynn""]",nm0000134,Robert De Niro,Hollywood,star,1943,Being Flynn,Being Flynn,2012,102,Drama,6.4,18376,Paul Weitz
+tt0457875,nm0000821,1,actor,"[""Col. Suryaveer Singh""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Ek Ajnabee,Ek Ajnabee,2005,142,"Action,Crime,Drama",5.3,1914,Apoorva Lakhia
+tt0459605,nm0000821,1,actor,"[""Eklavya""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Eklavya: The Royal Guard,Eklavya,2007,105,"Action,Drama,Mystery",6.0,3657,Vidhu Vinod Chopra
+tt0461936,nm0451321,1,actor,"[""Mark Donald (Don)""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Don,Don,2006,171,"Action,Crime,Thriller",7.2,45334,Farhan Akhtar
+tt0461936,nm0451321,2,actor,"[""Vijay Pal""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Don,Don,2006,171,"Action,Crime,Thriller",7.2,45334,Farhan Akhtar
+tt0464990,nm0747149,1,actor,"[""Amar S. Rao""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Jaanam,Jaanam,1992,127,Romance,5.3,104,Vikram Bhatt
+tt0466211,nm0747149,4,actor,"[""Kumar""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Dharma Karma,Dharma Karma,1997,128,"Action,Drama",6.0,58,Ravi Varma
+tt0473310,nm0000821,1,actor,"[""Babban Singh""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Ram Gopal Varma Ki Aag,Ram Gopal Varma Ki Aag,2007,171,"Action,Adventure,Comedy",1.4,7267,Ram Gopal Varma
+tt0476550,nm0000821,1,actor,"[""God""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,God Tussi Great Ho,God Tussi Great Ho,2008,152,"Comedy,Fantasy",3.8,5709,Rumi Jaffery
+tt0476649,nm0000821,1,actor,"[""Professor""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Darna Zaroori Hai,Darna Zaroori Hai,2005,108,"Comedy,Drama,Horror",5.5,3089,"J.D. Chakravarthi, Manish Gupta, Sajid Khan, Jijy Philip, Prawaal Raman, Vivek Shah, Ram Gopal Varma"
+tt0476878,nm0000821,1,self,"[""Self - Guest Appearance""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Struggler,Struggler,2006,,Thriller,6.6,19,Mahesh Manjrekar
+tt0486674,nm0000134,1,actor,"[""Ben""]",nm0000134,Robert De Niro,Hollywood,star,1943,What Just Happened,What Just Happened,2008,104,"Comedy,Drama",5.6,29552,Barry Levinson
+tt0489099,nm0159789,1,actor,"[""David Rice""]",nm0159789,Hayden Christensen,Hollywood,comparison,1981,Jumper,Jumper,2008,88,"Action,Adventure,Sci-Fi",6.1,341550,Doug Liman
+tt0490210,nm0000821,1,actor,"[""Subhash 'Sarkar' Nagare""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Sarkar Raj,Sarkar Raj,2008,125,"Crime,Drama",6.7,8245,Ram Gopal Varma
+tt0490454,nm0747149,3,actor,,nm0747149,Rahul Roy,Bollywood,comparison,1966,Meri Aashiqui,Meri Aashiqui,2005,,Romance,5.1,29,Jiiten Purohit
+tt0492931,nm0000138,1,self,"[""Self - Narrator""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,The 11th Hour,The 11th Hour,2007,95,Documentary,7.2,6096,"Leila Conners, Nadia Conners"
+tt0496806,nm0000199,8,actor,"[""Willy Bank""]",nm0000199,Al Pacino,Hollywood,star,1940,Ocean's Thirteen,Ocean's Thirteen,2007,122,"Crime,Thriller",6.9,393479,Steven Soderbergh
+tt0758774,nm0000138,1,actor,"[""Roger Ferris""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Body of Lies,Body of Lies,2008,128,"Action,Drama,Thriller",7.0,254104,Ridley Scott
+tt0772737,nm0000821,1,self,"[""Self""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Bollywood Remixed - Das indische Kino erobert den Westen,Bollywood Remixed - Das indische Kino erobert den Westen,2004,77,Documentary,5.2,672,Herbert Krill
+tt0772737,nm0451321,7,self,"[""Self""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Bollywood Remixed - Das indische Kino erobert den Westen,Bollywood Remixed - Das indische Kino erobert den Westen,2004,77,Documentary,5.2,672,Herbert Krill
+tt0780511,nm0000134,1,actor,"[""Frank Goode""]",nm0000134,Robert De Niro,Hollywood,star,1943,Everybody's Fine,Everybody's Fine,2009,99,"Adventure,Drama",7.1,68442,Kirk Jones
+tt0790724,nm0000129,1,actor,"[""Reacher""]",nm0000129,Tom Cruise,Hollywood,star,1962,Jack Reacher,Jack Reacher,2012,130,"Action,Thriller",7.0,398493,Christopher McQuarrie
+tt0795459,nm0000199,1,self,"[""Self - King Herod""]",nm0000199,Al Pacino,Hollywood,star,1940,Wilde Salomé,Wilde Salomé,2011,90,"Documentary,Drama",6.6,1132,Al Pacino
+tt0806088,nm0451321,8,actor,"[""Raj Malhotra""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Heyy Babyy,Heyy Babyy,2007,144,"Comedy,Drama",6.1,18181,Sajid Khan
+tt0808399,nm0159789,4,actor,"[""Ben (segment: Jiang Wen)""]",nm0159789,Hayden Christensen,Hollywood,comparison,1981,"New York, I Love You","New York, I Love You",2008,103,"Comedy,Drama,Romance",6.2,50520,"Mira Nair, Fatih Akin, Yvan Attal, Randall Balsmeyer, Allen Hughes, Shunji Iwai, Wen Jiang, Shekhar Kapur, Joshua Marston, Natalie Portman, Brett Ratner"
+tt0810913,nm0000199,4,actor,"[""Al Pacino""]",nm0000199,Al Pacino,Hollywood,star,1940,Jack and Jill,Jack and Jill,2011,91,"Comedy,Family",3.4,97690,Dennis Dugan
+tt0811066,nm0000821,1,actor,"[""Dhingra""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Shootout at Lokhandwala,Shootout at Lokhandwala,2007,122,"Action,Crime,Drama",7.2,11844,Apoorva Lakhia
+tt0813410,nm0310173,3,actor,"[""Shankar""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Sautela Bhai,Sautela Bhai,1996,144,Drama,6.3,43,B.R. Ishara
+tt0824375,nm0000821,1,actor,"[""Vijay""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Nishabd,Nishabd,2007,110,Drama,5.3,1920,Ram Gopal Varma
+tt0833476,nm0000821,6,actor,"[""Dancer""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Jhoom Barabar Jhoom,Jhoom Barabar Jhoom,2007,138,"Comedy,Drama,Musical",3.7,3736,Shaad Ali
+tt0833476,nm0000821,7,actor,"[""Singer""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Jhoom Barabar Jhoom,Jhoom Barabar Jhoom,2007,138,"Comedy,Drama,Musical",3.7,3736,Shaad Ali
+tt0841134,nm0747149,3,actor,"[""Singhania""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Naughty Boy,Naughty Boy,2006,,Comedy,3.9,76,T.L.V. Prasad
+tt0857381,nm0451321,10,actor,"[""Street Guitarist""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,I See You,I See You,2006,122,"Comedy,Drama,Fantasy",4.3,1289,Vivek b Agrawal
+tt0871510,nm0451321,1,actor,"[""Kabir Khan""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Chak De! India,Chak De! India,2007,153,"Drama,Family,Sport",8.1,93382,Shimit Amin
+tt0889168,nm0000821,5,self,"[""Self - Special Appearance""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Amrithadhare,Amrithadhare,2005,108,Drama,7.4,131,Nagathihalli Chandrashekar
+tt0891527,nm0000129,1,actor,"[""Senator Jasper Irving""]",nm0000129,Tom Cruise,Hollywood,star,1962,Lions for Lambs,Lions for Lambs,2007,92,"Crime,Drama,Mystery",6.2,57670,Robert Redford
+tt0926204,nm0310173,2,actor,"[""Inspector Avinash""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Jurrat,Jurrat,1989,146,"Action,Crime,Drama",5.0,55,David Dhawan
+tt0929754,nm0000821,1,actor,"[""Thakur Vijay Singh""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Ganga,Ganga,2006,102,"Action,Drama,Music",4.8,95,"Abhishek Chadha, Abhishek Chhadha"
+tt0949815,nm0000134,8,self,"[""Self""]",nm0000134,Robert De Niro,Hollywood,star,1943,Mr. Warmth: The Don Rickles Project,Mr. Warmth: The Don Rickles Project,2007,89,"Comedy,Documentary",7.6,1458,John Landis
+tt0959337,nm0000138,1,actor,"[""Frank Wheeler""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Revolutionary Road,Revolutionary Road,2008,119,"Drama,Romance",7.3,239892,Sam Mendes
+tt0970866,nm0000134,3,actor,"[""Jack Byrnes""]",nm0000134,Robert De Niro,Hollywood,star,1943,Little Fockers,Little Fockers,2010,98,"Comedy,Romance",5.5,130333,Paul Weitz
+tt0976026,nm0000821,1,actor,"[""Buddhadev Gupta""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Cheeni Kum,Cheeni Kum,2007,140,"Comedy,Drama,Romance",6.8,6114,R Balki
+tt0984122,nm0000821,6,actor,"[""Narrator""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Swami,Swami,2007,140,Drama,6.9,471,Ganesh Acharya
+tt0985694,nm0000134,3,actor,"[""Senator McLaughlin""]",nm0000134,Robert De Niro,Hollywood,star,1943,Machete,Machete,2010,105,"Action,Crime,Thriller",6.6,211146,"Ethan Maniquis, Robert Rodriguez"
+tt0985699,nm0000129,1,actor,"[""Colonel Claus von Stauffenberg""]",nm0000129,Tom Cruise,Hollywood,star,1962,Valkyrie,Valkyrie,2008,121,"Drama,History,Thriller",7.1,279157,Bryan Singer
+tt0991346,nm0000821,1,actor,"[""Kailash 'Bhoothnath' Nath""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Bhoothnath,Bhoothnath,2008,150,"Comedy,Drama,Family",6.5,13719,Vivek Sharma
+tt0991346,nm0451321,7,actor,"[""Aditya Sharma""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Bhoothnath,Bhoothnath,2008,150,"Comedy,Drama,Family",6.5,13719,Vivek Sharma
+tt0993846,nm0000138,1,actor,"[""Jordan Belfort""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,The Wolf of Wall Street,The Wolf of Wall Street,2013,180,"Biography,Comedy,Crime",8.2,1845662,Martin Scorsese
+tt1013743,nm0000129,1,actor,"[""Roy Miller""]",nm0000129,Tom Cruise,Hollywood,star,1962,Knight and Day,Knight and Day,2010,109,"Action,Adventure,Comedy",6.3,227868,James Mangold
+tt1024943,nm0451321,1,actor,"[""Om Prakash Makhija""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Om Shanti Om,Om Shanti Om,2007,162,"Action,Comedy,Drama",6.9,57778,Farah Khan
+tt1024943,nm0451321,2,actor,"[""Om Kapoor""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Om Shanti Om,Om Shanti Om,2007,162,"Action,Comedy,Drama",6.9,57778,Farah Khan
+tt10267706,nm0000821,1,actor,,nm0000821,Amitabh Bachchan,Bollywood,star,1942,The Great Man,The Great Man,2016,,Drama,,,Tamilvannan
+tt10309902,nm0000821,1,actor,"[""Adv. Lateef Zaidi""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Chehre,Chehre,2021,139,"Drama,Mystery,Thriller",6.1,29165,Rumi Jaffery
+tt10333912,nm0000821,1,actor,"[""Mirza Chunnan Nawab""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Gulabo Sitabo,Gulabo Sitabo,2020,124,"Comedy,Drama",6.3,14325,Shoojit Sircar
+tt1034331,nm0000134,1,actor,"[""Turk""]",nm0000134,Robert De Niro,Hollywood,star,1943,Righteous Kill,Righteous Kill,2008,101,"Crime,Mystery,Thriller",6.0,97215,Jon Avnet
+tt1034331,nm0000199,2,actor,"[""Rooster""]",nm0000199,Al Pacino,Hollywood,star,1940,Righteous Kill,Righteous Kill,2008,101,"Crime,Mystery,Thriller",6.0,97215,Jon Avnet
+tt1039969,nm0000821,1,actor,"[""Harish 'Harry' Mishra""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,The Last Lear,The Last Lear,2007,130,Drama,6.9,1202,Rituparno Ghosh
+tt10419042,nm0000821,1,actor,"[""Amitabh Bachchan (AB)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,AB Aani CD,AB Aani CD,2020,120,Comedy,6.7,230,Milind Lele
+tt1045658,nm0000134,3,actor,"[""Pat Sr.""]",nm0000134,Robert De Niro,Hollywood,star,1943,Silver Linings Playbook,Silver Linings Playbook,2012,122,"Comedy,Drama,Romance",7.7,782221,David O. Russell
+tt1057581,nm1500155,1,actor,"[""Art""]",nm1500155,Robert Pattinson,Hollywood,star,1986,How to Be,How to Be,2008,85,"Comedy,Drama",5.3,4120,Oliver Irving
+tt10578490,nm0000138,6,self,"[""Self""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,And We Go Green,And We Go Green,2019,99,"Documentary,Sport",6.6,263,"Fisher Stevens, Malcolm Venville"
+tt10623274,nm0000821,1,actor,,nm0000821,Amitabh Bachchan,Bollywood,star,1942,The Great Leader,The Great Leader,2017,,Drama,2.6,47,"Abhishek Chadha, Abhishek Chhadha"
+tt1067583,nm1500155,1,actor,"[""Jacob""]",nm1500155,Robert Pattinson,Hollywood,star,1986,Water for Elephants,Water for Elephants,2011,120,"Drama,Romance",6.9,125261,Francis Lawrence
+tt1099212,nm1500155,2,actor,"[""Edward Cullen""]",nm1500155,Robert Pattinson,Hollywood,star,1986,Twilight,Twilight,2008,122,"Drama,Fantasy,Romance",5.4,541508,Catherine Hardwicke
+tt1099212,nm1210124,7,actor,"[""Jacob Black""]",nm1210124,Taylor Lautner,Hollywood,comparison,1992,Twilight,Twilight,2008,122,"Drama,Fantasy,Romance",5.4,541508,Catherine Hardwicke
+tt1101046,nm0000134,5,self,"[""Self""]",nm0000134,Robert De Niro,Hollywood,star,1943,Le Cirque: A Table in Heaven,Le Cirque: A Table in Heaven,2007,78,Documentary,6.6,126,Andrew Rossi
+tt1104083,nm1500155,1,actor,"[""Salvador Dalí""]",nm1500155,Robert Pattinson,Hollywood,star,1986,Little Ashes,Little Ashes,2008,112,"Biography,Drama,History",6.3,10162,Paul Morrison
+tt11112532,nm0747149,3,actor,"[""Daddy""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Agra,Agra,2023,132,Drama,5.4,1808,Kanu Behl
+tt11214590,nm0000199,3,actor,"[""Aldo Gucci""]",nm0000199,Al Pacino,Hollywood,star,1940,House of Gucci,House of Gucci,2021,158,"Biography,Crime,Drama",6.6,178714,Ridley Scott
+tt1127220,nm0000821,8,self,"[""Self - actor (Special Appearance)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Mr Bhatti on Chutti,Mr Bhatti on Chutti,2012,,Comedy,3.9,105,Karan Razdan
+tt11286314,nm0000138,1,actor,"[""Dr. Randall Mindy""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Don't Look Up,Don't Look Up,2021,138,"Comedy,Drama,Sci-Fi",7.1,688657,Adam McKay
+tt1130884,nm0000138,1,actor,"[""Teddy Daniels""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Shutter Island,Shutter Island,2010,138,"Mystery,Thriller",8.2,1705612,Martin Scorsese
+tt1135084,nm0159789,2,actor,"[""A.J.""]",nm0159789,Hayden Christensen,Hollywood,comparison,1981,Takers,Takers,2010,107,"Action,Crime,Drama",6.2,69193,John Luessenhop
+tt11460992,nm0000821,2,actor,"[""Narayan Vedant""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Runway 34,Runway 34,2022,145,"Drama,Thriller",7.0,31984,Ajay Devgn
+tt11561116,nm0000134,1,actor,"[""Peter Willis""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Whisper Man,The Whisper Man,2026,111,"Crime,Drama,Thriller",6.2,76933,James Ashcroft
+tt1182884,nm0451321,6,actor,"[""Pawan Raj Gandhi""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Dulha Mil Gaya,Dulha Mil Gaya,2010,152,"Comedy,Drama,Romance",4.3,3066,Mudassar Aziz
+tt1182884,nm0451321,7,actor,"[""PRG""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Dulha Mil Gaya,Dulha Mil Gaya,2010,152,"Comedy,Drama,Romance",4.3,3066,Mudassar Aziz
+tt1182937,nm0451321,1,actor,"[""Surinder 'Suri' Sahni""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Rab Ne Bana Di Jodi,Rab Ne Bana Di Jodi,2008,167,"Comedy,Drama,Music",7.2,60997,Aditya Chopra
+tt1182937,nm0451321,2,actor,"[""Raj Kapoor""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Rab Ne Bana Di Jodi,Rab Ne Bana Di Jodi,2008,167,"Comedy,Drama,Music",7.2,60997,Aditya Chopra
+tt1183917,nm0000821,1,actor,"[""Professor Venkat Subramaniam""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Teen Patti,Teen Patti,2010,140,"Crime,Drama,Thriller",4.2,1697,Leena Yadav
+tt11841496,nm0000129,5,self,"[""Self""]",nm0000129,Tom Cruise,Hollywood,star,1962,Theaters of War,Theaters of War,2022,88,"Documentary,History",7.6,249,Roger Stahl
+tt1185353,nm0000134,9,self,"[""Self""]",nm0000134,Robert De Niro,Hollywood,star,1943,Erika Rabau: Puck of Berlin,Erika Rabau: Puck of Berlin,2008,87,Documentary,7.3,39,Samson Vicent
+tt1188996,nm0451321,1,actor,"[""Rizvan Khan""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,My Name Is Khan,My Name Is Khan,2010,165,"Drama,Romance",7.9,125111,Karan Johar
+tt1196591,nm0310173,7,actor,"[""Anand Mathur""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Begaanaa,Begaanaa,1986,,Drama,7.9,57,Ambrish Sangal
+tt1196591,nm0310173,8,actor,"[""Kailashnath Rana""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Begaanaa,Begaanaa,1986,,Drama,7.9,57,Ambrish Sangal
+tt1204975,nm0000134,1,actor,"[""Paddy""]",nm0000134,Robert De Niro,Hollywood,star,1943,Last Vegas,Last Vegas,2013,105,Comedy,6.6,141433,Jon Turteltaub
+tt1212428,nm1500155,2,actor,"[""Henry Costin""]",nm1500155,Robert Pattinson,Hollywood,star,1986,The Lost City of Z,The Lost City of Z,2016,141,"Adventure,Biography,Drama",6.6,108190,James Gray
+tt1217608,nm0000821,1,actor,"[""Dr. Ajay Singh""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Yaar Meri Zindagi,Yaar Meri Zindagi,2008,,"Drama,Family,Musical",4.4,71,"Ashok Gupta, Mukul Dutta"
+tt1219289,nm0000134,4,actor,"[""Carl Van Loon""]",nm0000134,Robert De Niro,Hollywood,star,1943,Limitless,Limitless,2011,105,"Sci-Fi,Thriller",7.4,659031,Neil Burger
+tt1221131,nm0000129,5,self,"[""Self""]",nm0000129,Tom Cruise,Hollywood,star,1962,Don't Tell My Booker!!!,Don't Tell My Booker!!!,2007,100,Documentary,6.9,41,Dave Cote
+tt1221131,nm0000138,7,self,"[""Self""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Don't Tell My Booker!!!,Don't Tell My Booker!!!,2007,100,Documentary,6.9,41,Dave Cote
+tt1227762,nm0000821,1,actor,"[""Genius""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Aladin,Aladin,2009,132,"Action,Adventure,Fantasy",4.7,3877,Sujoy Ghosh
+tt1229238,nm0000129,1,actor,"[""Ethan Hunt""]",nm0000129,Tom Cruise,Hollywood,star,1962,Mission: Impossible - Ghost Protocol,Mission: Impossible - Ghost Protocol,2011,132,"Action,Adventure,Thriller",7.4,572811,Brad Bird
+tt12299608,nm1500155,1,actor,"[""Mickey Barnes""]",nm1500155,Robert Pattinson,Hollywood,star,1986,Mickey 17,Mickey 17,2025,137,"Adventure,Comedy,Fantasy",6.7,276091,Bong Joon Ho
+tt12358586,nm0000138,2,self,"[""Self""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Notes on an American Film Director at Work,Notes on an American Film Director at Work,2008,64,Documentary,7.0,85,Jonas Mekas
+tt12395840,nm0747149,7,actor,"[""Roshan Migrant Worker""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Walk,Walk,2023,100,Drama,9.3,141,Nitin Kumar Gupta
+tt12455636,nm1500155,1,actor,"[""Noah""]",nm1500155,Robert Pattinson,Hollywood,star,1986,The Take,The Take,2027,,"Crime,Drama,Romance",,,Fernando Meirelles
+tt12479360,nm0000129,5,self,"[""Self""]",nm0000129,Tom Cruise,Hollywood,star,1962,Carnet de Dubaï Hiver I: Nuits (Carnet Filmé: 7 décembre 2011),Carnet de Dubaï Hiver I: Nuits (Carnet Filmé: 7 décembre 2011),2012,70,Documentary,,,Gérard Courant
+tt1259571,nm1500155,2,actor,"[""Edward Cullen""]",nm1500155,Robert Pattinson,Hollywood,star,1986,The Twilight Saga: New Moon,The Twilight Saga: New Moon,2009,130,"Adventure,Drama,Fantasy",4.8,330486,Chris Weitz
+tt1259571,nm1210124,3,actor,"[""Jacob Black""]",nm1210124,Taylor Lautner,Hollywood,comparison,1992,The Twilight Saga: New Moon,The Twilight Saga: New Moon,2009,130,"Adventure,Drama,Fantasy",4.8,330486,Chris Weitz
+tt12735488,nm0000821,2,actor,"[""Ashwatthama""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Kalki 2898 AD,Kalki 2898-AD,2024,180,"Action,Adventure,Fantasy",7.0,78907,Nag Ashwin
+tt12844910,nm0451321,1,actor,"[""Pathaan""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Pathaan,Pathaan,2023,146,"Action,Adventure,Thriller",5.8,168171,Siddharth Anand
+tt1285241,nm0451321,1,actor,"[""Don""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Don 2,Don 2,2011,148,"Action,Crime,Thriller",7.1,62817,Farhan Akhtar
+tt1302006,nm0000134,1,actor,"[""Frank Sheeran""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Irishman,The Irishman,2019,209,"Biography,Crime,Drama",7.8,484528,Martin Scorsese
+tt1302006,nm0000199,2,actor,"[""Jimmy Hoffa""]",nm0000199,Al Pacino,Hollywood,star,1940,The Irishman,The Irishman,2019,209,"Biography,Crime,Drama",7.8,484528,Martin Scorsese
+tt13055982,nm0000134,2,actor,"[""Sheriff Church""]",nm0000134,Robert De Niro,Hollywood,star,1943,Savage Salvation,Savage Salvation,2022,101,"Action,Thriller",4.8,4292,Randall Emmett
+tt13152476,nm1500155,1,actor,"[""James Bond""]",nm1500155,Robert Pattinson,Hollywood,star,1986,Bond 26,Bond 26,2028,,"Action,Adventure,Crime",,,Denis Villeneuve
+tt13160428,nm1210124,3,actor,"[""Scott""]",nm1210124,Taylor Lautner,Hollywood,comparison,1992,The Token Groomsman,The Token Groomsman,,,"Comedy,Romance",,,Natalie Simpkins
+tt1318063,nm0000134,2,self,"[""Self""]",nm0000134,Robert De Niro,Hollywood,star,1943,"Kill Gil, Volume 2","Kill Gil, Volume 2",2006,85,Documentary,8.0,16,"Gil Rossellini, Ingeborg Wyss"
+tt1324999,nm1500155,2,actor,"[""Edward Cullen""]",nm1500155,Robert Pattinson,Hollywood,star,1986,The Twilight Saga: Breaking Dawn - Part 1,The Twilight Saga: Breaking Dawn - Part 1,2011,117,"Adventure,Drama,Fantasy",5.0,280273,Bill Condon
+tt1324999,nm1210124,3,actor,"[""Jacob Black""]",nm1210124,Taylor Lautner,Hollywood,comparison,1992,The Twilight Saga: Breaking Dawn - Part 1,The Twilight Saga: Breaking Dawn - Part 1,2011,117,"Adventure,Drama,Fantasy",5.0,280273,Bill Condon
+tt1325004,nm1500155,2,actor,"[""Edward Cullen""]",nm1500155,Robert Pattinson,Hollywood,star,1986,The Twilight Saga: Eclipse,The Twilight Saga: Eclipse,2010,124,"Action,Adventure,Drama",5.1,289597,David Slade
+tt1325004,nm1210124,3,actor,"[""Jacob Black""]",nm1210124,Taylor Lautner,Hollywood,comparison,1992,The Twilight Saga: Eclipse,The Twilight Saga: Eclipse,2010,124,"Action,Adventure,Drama",5.1,289597,David Slade
+tt1328620,nm0000821,1,actor,"[""Thakur Vijay 'Thakur Kaka' Singh""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Gangotri,Gangotri,2007,,"Action,Crime,Drama",6.2,55,"Abhishek Chadha, Abhishek Chhadha"
+tt13334578,nm0000821,4,actor,"[""Maharishi Dalapathi""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Ganapath,Ganapath,2023,133,"Action,Drama,Sci-Fi",2.5,10868,Vikas Bahl
+tt1333644,nm0000199,3,actor,"[""Uncle Carmine""]",nm0000199,Al Pacino,Hollywood,star,1940,In the Hand of Dante,In the Hand of Dante,2025,150,"Crime,Drama,Mystery",4.9,5150,Julian Schnabel
+tt1336608,nm0000129,3,actor,"[""Stacee Jaxx""]",nm0000129,Tom Cruise,Hollywood,star,1962,Rock of Ages,Rock of Ages,2012,123,"Comedy,Drama,Musical",5.9,85690,Adam Shankman
+tt1341334,nm0000821,1,actor,,nm0000821,Amitabh Bachchan,Bollywood,star,1942,Six Suspects,Six Suspects,,,"Crime,Drama,Mystery",,,
+tt13423426,nm0000134,8,self,"[""Self""]",nm0000134,Robert De Niro,Hollywood,star,1943,Trump vs Hollywood,Trump vs Hollywood,2020,85,Documentary,4.3,35,Daphne Barak
+tt1343092,nm0000138,1,actor,"[""Jay Gatsby""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,The Great Gatsby,The Great Gatsby,2013,143,"Drama,Romance",7.2,654471,Baz Luhrmann
+tt1343092,nm0000821,8,actor,"[""Meyer Wolfshiem""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,The Great Gatsby,The Great Gatsby,2013,143,"Drama,Romance",7.2,654471,Baz Luhrmann
+tt13680306,nm0000821,1,actor,,nm0000821,Amitabh Bachchan,Bollywood,star,1942,Taalismaan,Taalismaan,2025,,Fantasy,2.9,28,Ram Madhvani
+tt1375666,nm0000138,1,actor,"[""Cobb""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Inception,Inception,2010,148,"Adventure,Sci-Fi,Thriller",8.8,2900168,Christopher Nolan
+tt13766102,nm0451321,1,self,"[""Self""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Making of the Film - Jab Tak Hai Jaan,Making of the Film - Jab Tak Hai Jaan,2014,,Documentary,7.7,22,Santosh Kumar
+tt1389096,nm0000199,1,actor,"[""Val""]",nm0000199,Al Pacino,Hollywood,star,1940,Stand Up Guys,Stand Up Guys,2012,95,"Comedy,Crime,Thriller",6.4,60261,Fisher Stevens
+tt13918626,nm0000134,1,actor,,nm0000134,Robert De Niro,Hollywood,star,1943,The Formula,The Formula,,,"Crime,Drama,Sport",,,Gerard McMurray
+tt1401618,nm0000821,8,actor,"[""Nahar Singh ( Special Appearance)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Paan khaye Saiyan Hamaar,Paan khaye Saiyan Hamaar,1984,,Action,3.6,33,Sujit Kumar
+tt1403981,nm1500155,1,actor,"[""Tyler Hawkins""]",nm1500155,Robert Pattinson,Hollywood,star,1986,Remember Me,Remember Me,2010,113,"Drama,Romance",7.1,168140,Allen Coulter
+tt14101264,nm0747149,2,actor,"[""Colonel Suresh Yadav""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,L.A.C.,L.A.C.,2022,90,Action,8.4,9,Nitin Kumar Gupta
+tt1423995,nm0000134,3,actor,"[""Jack""]",nm0000134,Robert De Niro,Hollywood,star,1943,Stone,Stone,2010,105,"Drama,Mystery,Thriller",5.4,44395,John Curran
+tt1433813,nm0000138,1,actor,"[""Narrator""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Hubble 3D,Hubble 3D,2010,45,Documentary,7.6,4724,Toni Myers
+tt1440732,nm1500155,1,actor,"[""Georges Duroy""]",nm1500155,Robert Pattinson,Hollywood,star,1986,Bel Ami,Bel Ami,2012,102,"Crime,Drama,History",5.4,20079,"Declan Donnellan, Nick Ormerod"
+tt14438964,nm0000821,1,actor,"[""Harish Bhalla""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Goodbye,Goodbye,2022,130,"Comedy,Drama,Family",6.8,12795,Vikas Bahl
+tt1448755,nm0000134,3,actor,"[""Hunter""]",nm0000134,Robert De Niro,Hollywood,star,1943,Killer Elite,Killer Elite,2011,116,"Action,Crime,Thriller",6.4,142799,Gary McKendry
+tt1451797,nm0000821,1,actor,"[""Vijay Harshvardhan Malik""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Rann,Rann,2010,137,"Drama,Mystery,Thriller",6.9,2817,Ram Gopal Varma
+tt1452628,nm0159789,1,actor,"[""Luke""]",nm0159789,Hayden Christensen,Hollywood,comparison,1981,Vanishing on 7th Street,Vanishing on 7th Street,2010,92,"Horror,Mystery,Thriller",4.9,28750,Brad Anderson
+tt14592064,nm1210124,2,actor,"[""Troy Lambert""]",nm1210124,Taylor Lautner,Hollywood,comparison,1992,Home Team,Home Team,2022,95,"Comedy,Drama,Sport",6.0,25019,"Charles Kinnane, Daniel Kinnane"
+tt1475415,nm0000821,1,self,"[""Self""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Sunset Bollywood,Sunset Bollywood,2005,60,Documentary,6.9,684,Komal Tolani
+tt1475415,nm0310173,6,self,"[""Self""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Sunset Bollywood,Sunset Bollywood,2005,60,Documentary,6.9,684,Komal Tolani
+tt1475415,nm0451321,9,self,"[""Self""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Sunset Bollywood,Sunset Bollywood,2005,60,Documentary,6.9,684,Komal Tolani
+tt1480295,nm0000134,1,actor,"[""Benjamin Ford""]",nm0000134,Robert De Niro,Hollywood,star,1943,Killing Season,Killing Season,2013,91,"Action,Drama,Thriller",5.4,40517,Mark Steven Johnson
+tt1480656,nm1500155,1,actor,"[""Eric Packer""]",nm1500155,Robert Pattinson,Hollywood,star,1986,Cosmopolis,Cosmopolis,2012,109,"Crime,Drama,Mystery",5.1,52845,David Cronenberg
+tt1483013,nm0000129,1,actor,"[""Jack""]",nm0000129,Tom Cruise,Hollywood,star,1962,Oblivion,Oblivion,2013,124,"Action,Adventure,Sci-Fi",7.0,595398,Joseph Kosinski
+tt15073568,nm0000129,1,actor,,nm0000129,Tom Cruise,Hollywood,star,1962,Untitled Tom Cruise/SpaceX Project,Untitled Tom Cruise/SpaceX Project,,,,,,Doug Liman
+tt15181326,nm0000199,3,actor,"[""M.L. Hall""]",nm0000199,Al Pacino,Hollywood,star,1940,Dead Man's Wire,Dead Man's Wire,2025,105,"Biography,Crime,Drama",6.4,17069,Gus Van Sant
+tt15309708,nm0000821,1,actor,"[""Amit Shrivastav""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Uunchai,Uunchai,2022,173,"Adventure,Comedy,Drama",7.0,7968,Sooraj R. Barjatya
+tt1532957,nm0000821,1,actor,"[""Auro""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Paa,Paa,2009,133,"Comedy,Drama",7.1,13250,R Balki
+tt15354916,nm0451321,1,actor,"[""Vikram Rathore""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Jawan,Jawan,2023,169,"Action,Crime,Drama",6.9,114000,Atlee
+tt15354916,nm0451321,2,actor,"[""Azad""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Jawan,Jawan,2023,169,"Action,Crime,Drama",6.9,114000,Atlee
+tt1535612,nm0000199,2,actor,"[""Detective Charles Stanford""]",nm0000199,Al Pacino,Hollywood,star,1940,The Son of No One,The Son of No One,2011,90,"Action,Crime,Drama",5.1,18841,Dito Montiel
+tt15384508,nm0000199,2,actor,"[""Harvey Stride""]",nm0000199,Al Pacino,Hollywood,star,1940,Sniff,Sniff,,104,"Crime,Drama,Mystery",,,Taylor Hackford
+tt1552224,nm0159789,2,actor,"[""Jacob""]",nm0159789,Hayden Christensen,Hollywood,comparison,1981,Outcast,Outcast,2014,99,"Action,Adventure,Thriller",4.6,15117,Nick Powell
+tt1558827,nm0000138,3,self,"[""Self""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Model Culture: One + Night in Bangkok,Model Culture: One + Night in Bangkok,2009,59,Comedy,5.3,21,Dave Cote
+tt1562871,nm0451321,1,actor,"[""Shekhar Subramanium""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Ra.One,Ra.One,2011,156,"Action,Sci-Fi,Thriller",5.1,53535,Anubhav Sinha
+tt1562871,nm0451321,2,actor,"[""G.One""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Ra.One,Ra.One,2011,156,"Action,Sci-Fi,Thriller",5.1,53535,Anubhav Sinha
+tt15654262,nm0000821,6,self,"[""Self""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Chup,Chup,2022,135,"Drama,Horror,Mystery",7.4,28096,"R Balki, Ashutosh Sharma"
+tt1568343,nm0000199,1,actor,"[""Simon""]",nm0000199,Al Pacino,Hollywood,star,1940,The Humbling,The Humbling,2014,112,"Comedy,Drama,Romance",5.5,7696,"Barry Levinson, Alessandro Derviso"
+tt1589495,nm0747149,11,actor,"[""Spenser""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Rafta Rafta: The Speed,Rafta Rafta: The Speed,2006,,"Action,Crime,Drama",4.8,13,Raj Sharma
+tt15909214,nm0000138,1,actor,"[""Jim Jones""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Jim Jones,Jim Jones,,,,,,
+tt1592191,nm0000129,2,self,"[""Self""]",nm0000129,Tom Cruise,Hollywood,star,1962,"Sex, Drugs & Religion","Sex, Drugs & Religion",2010,71,"Comedy,Documentary,News",5.6,118,B.A. Brooks
+tt15944428,nm0000821,2,self,"[""Self""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Ghoomer,Ghoomer,2023,135,"Drama,Sport",7.5,12939,R Balki
+tt1600195,nm1210124,1,actor,"[""Nathan""]",nm1210124,Taylor Lautner,Hollywood,comparison,1992,Abduction,Abduction,2011,106,"Action,Drama,Mystery",5.1,86950,John Singleton
+tt1608509,nm0000821,1,actor,"[""Narrator""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Ek Krantiveer: Vasudev Balwant Phadke,Ek Krantiveer: Vasudev Balwant Phadke,2007,126,"Action,History",6.7,70,Gajendra Vitthal Ahire
+tt16155570,nm0000821,1,actor,,nm0000821,Amitabh Bachchan,Bollywood,star,1942,Ishq Chakallas,Ishq Chakallas,,,Romance,,,Ashok Yadav
+tt1616195,nm0000138,1,actor,"[""J. Edgar Hoover""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,J. Edgar,J. Edgar,2011,137,"Biography,Drama,Romance",6.5,139641,Clint Eastwood
+tt16211558,nm0451321,1,actor,,nm0451321,Shah Rukh Khan,Bollywood,star,1965,Aashiq Abu-SRK film,Aashiq Abu-SRK film,,,,,,Aashiq Abu
+tt1631867,nm0000129,1,actor,"[""Cage""]",nm0000129,Tom Cruise,Hollywood,star,1962,Edge of Tomorrow,Edge of Tomorrow,2014,113,"Action,Adventure,Sci-Fi",7.9,824245,Doug Liman
+tt1633159,nm0747149,3,actor,"[""Professor Anil Anand""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Ada... A Way of Life,Ada... A Way of Life,2010,120,"Action,Crime,Drama",3.8,65,"Tanvir Ahmad, Tanvir Ahmed"
+tt1661382,nm0000134,1,actor,"[""Billy 'The Kid' McDonnen""]",nm0000134,Robert De Niro,Hollywood,star,1943,Grudge Match,Grudge Match,2013,113,"Comedy,Drama,Sport",6.4,65864,Peter Segal
+tt1663202,nm0000138,1,actor,"[""Hugh Glass""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,The Revenant,The Revenant,2015,156,"Action,Drama,Western",8.0,972037,Alejandro G. Iñárritu
+tt1673434,nm1500155,2,actor,"[""Edward Cullen""]",nm1500155,Robert Pattinson,Hollywood,star,1986,The Twilight Saga: Breaking Dawn - Part 2,The Twilight Saga: Breaking Dawn - Part 2,2012,115,"Adventure,Drama,Fantasy",5.6,289227,Bill Condon
+tt1673434,nm1210124,3,actor,"[""Jacob Black""]",nm1210124,Taylor Lautner,Hollywood,comparison,1992,The Twilight Saga: Breaking Dawn - Part 2,The Twilight Saga: Breaking Dawn - Part 2,2012,115,"Adventure,Drama,Fantasy",5.6,289227,Bill Condon
+tt1710551,nm0000138,4,self,"[""Self""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Dante Ferretti: Scenografo italiano,Dante Ferretti: Scenografo italiano,2010,52,"Biography,Documentary",7.0,40,Gianfranco Giagni
+tt1712187,nm0000134,1,actor,"[""Adrian""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Ages of Love,Manuale d'am3re,2011,125,"Comedy,Romance",5.9,4855,Giovanni Veronesi
+tt1728986,nm0000821,1,actor,"[""Bachchan""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Bol Bachchan,Bol Bachchan,2012,155,"Action,Comedy",5.7,11338,Rohit Shetty
+tt1745960,nm0000129,1,actor,"[""Capt. Pete 'Maverick' Mitchell""]",nm0000129,Tom Cruise,Hollywood,star,1962,Top Gun: Maverick,Top Gun: Maverick,2022,130,"Action,Drama",8.2,917598,Joseph Kosinski
+tt1748179,nm0000134,2,actor,"[""Simon Silver""]",nm0000134,Robert De Niro,Hollywood,star,1943,Red Lights,Red Lights,2012,114,"Drama,Fantasy,Mystery",6.1,72404,Rodrigo Cortés
+tt17498704,nm0000134,4,self,"[""Self""]",nm0000134,Robert De Niro,Hollywood,star,1943,Leonardo DiCaprio: In His Own Words,DiCaprio: In His Own Words,1998,56,Biography,,,Dante J. Pugliese
+tt17498704,nm0000138,7,self,"[""Self""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Leonardo DiCaprio: In His Own Words,DiCaprio: In His Own Words,1998,56,Biography,,,Dante J. Pugliese
+tt1772288,nm0000199,1,actor,"[""Danny Collins""]",nm0000199,Al Pacino,Hollywood,star,1940,Danny Collins,Danny Collins,2015,106,"Comedy,Drama,Music",7.0,35389,Dan Fogelman
+tt1773042,nm0451321,9,self,"[""Self""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Shahrukh Bola 'Khoobsurat Hai Tu'... And She Believed in It,Shahrukh Bola 'Khoobsurat Hai Tu'... And She Believed in It,2010,89,"Comedy,Drama",4.5,1081,Makrand Deshpande
+tt1781827,nm0000134,3,actor,"[""Ray Arcel""]",nm0000134,Robert De Niro,Hollywood,star,1943,Hands of Stone,Hands of Stone,2016,111,"Biography,Drama,Sport",6.6,18942,Jonathan Jakubowicz
+tt1815708,nm0000134,2,actor,"[""Joe Sarcone""]",nm0000134,Robert De Niro,Hollywood,star,1943,Freelancers,Freelancers,2012,96,"Action,Crime,Drama",4.7,11307,Jessy Terrero
+tt1825833,nm0000821,2,actor,"[""Lokanatha Sharma""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Kandahar,Kandahar,2010,150,"Action,Drama",3.4,490,"Major Ravi, Kudamaloor Rajaji"
+tt1837636,nm1500155,3,actor,"[""T.E. Lawrence""]",nm1500155,Robert Pattinson,Hollywood,star,1986,Queen of the Desert,Queen of the Desert,2015,128,"Adventure,Biography,Drama",5.7,13888,Werner Herzog
+tt1848771,nm0000821,1,actor,"[""Prabhakar Anand""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Aarakshan,Aarakshan,2011,164,"Drama,Thriller",6.2,6363,Prakash Jha
+tt1853728,nm0000138,3,actor,"[""Calvin J. Candie""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Django Unchained,Django Unchained,2012,165,"Drama,Western",8.5,1932864,Quentin Tarantino
+tt1857740,nm0000821,1,self,"[""Self""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Bollywood: The Greatest Love Story Ever Told,Bollywood: The Greatest Love Story Ever Told,2011,81,Documentary,5.9,142,"Rakeysh Omprakash Mehra, Jeff Zimbalist"
+tt1860213,nm0000134,1,actor,"[""Dick Kelly""]",nm0000134,Robert De Niro,Hollywood,star,1943,Dirty Grandpa,Dirty Grandpa,2016,102,Comedy,5.9,144504,Dan Mazer
+tt18655010,nm0747149,7,actor,,nm0747149,Rahul Roy,Bollywood,comparison,1966,Lucknow Junction,Lucknow Junction,2022,,Action,,,Vijay Pal
+tt1869296,nm0000821,1,actor,"[""Vijju 'Bbuddah'""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Bbuddah... Hoga Terra Baap,Bbuddah... Hoga Terra Baap,2011,114,"Action,Comedy,Crime",5.6,3240,Puri Jagannadh
+tt1877830,nm1500155,1,actor,"[""Bruce Wayne""]",nm1500155,Robert Pattinson,Hollywood,star,1986,The Batman,The Batman,2022,176,"Action,Crime,Mystery",7.8,963993,Matt Reeves
+tt1877830,nm1500155,2,actor,"[""The Batman""]",nm1500155,Robert Pattinson,Hollywood,star,1986,The Batman,The Batman,2022,176,"Action,Crime,Mystery",7.8,963993,Matt Reeves
+tt18815568,nm0747149,2,actor,"[""Masiha""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Smile Hearts,Smile Hearts,2022,,Family,9.3,18,"Dr. Balkrishna, Shashikant Sharma"
+tt1931435,nm0000134,1,actor,"[""Don""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Big Wedding,The Big Wedding,2013,89,"Comedy,Drama,Romance",5.6,54231,Justin Zackham
+tt1967614,nm0000134,1,actor,"[""Jackie Burke""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Comedian,The Comedian,2016,120,"Comedy,Drama,Romance",5.8,8728,Taylor Hackford
+tt19850008,nm1500155,1,actor,"[""Bruce Wayne""]",nm1500155,Robert Pattinson,Hollywood,star,1986,The Batman: Part II,The Batman: Part II,2028,,"Action,Crime,Mystery",,,Matt Reeves
+tt19850008,nm1500155,2,actor,"[""The Batman""]",nm1500155,Robert Pattinson,Hollywood,star,1986,The Batman: Part II,The Batman: Part II,2028,,"Action,Crime,Mystery",,,Matt Reeves
+tt19851450,nm0000821,1,actor,"[""Chintan's Father""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Fakt Mahilao Maate,Fakt Mahilao Maate,2022,137,Comedy,7.6,1134,Jay Bodas
+tt19856854,nm0000199,5,self,"[""Self""]",nm0000199,Al Pacino,Hollywood,star,1940,Johnny's Inferno,Johnny's Inferno,2027,,"Documentary,Drama",,,Boris Acosta
+tt19861214,nm0000134,1,self,"[""Self""]",nm0000134,Robert De Niro,Hollywood,star,1943,Nobu,Nobu,2024,110,Documentary,6.7,268,Matt Tyrnauer
+tt1986904,nm0310173,1,actor,"[""Karan""]",nm0310173,Kumar Gaurav,Bollywood,comparison,1956,Muthi Bhar Zameen,Muthi Bhar Zameen,1996,,Action,5.0,14,Tinnu Anand
+tt20258920,nm0000134,7,actor,"[""Emmanuel Ashburn""]",nm0000134,Robert De Niro,Hollywood,star,1943,Tin Soldier,Tin Soldier,2025,86,"Action,Biography,Drama",3.3,4600,Brad Furman
+tt2112124,nm0451321,2,actor,"[""Rahul Mithaiwala""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Chennai Express,Chennai Express,2013,141,"Action,Comedy,Romance",6.3,74830,Rohit Shetty
+tt21284270,nm0000134,1,actor,"[""Jake Kejeune""]",nm0000134,Robert De Niro,Hollywood,star,1943,Shutout,Shutout,,,Drama,,,David O. Russell
+tt21402698,nm0000138,1,actor,,nm0000138,Leonardo DiCaprio,Hollywood,star,1974,"The Wager: A Tale of Shipwreck, Mutiny, and Murder","The Wager: A Tale of Shipwreck, Mutiny, and Murder",,,,,,Martin Scorsese
+tt2169432,nm0000138,2,self,"[""Self""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Titanic: 100 Years On,Titanic: 100 Years On,2012,70,"Documentary,History",7.0,48,Tara Pirnia
+tt2172584,nm1500155,3,actor,"[""Jerome Fontana""]",nm1500155,Robert Pattinson,Hollywood,star,1986,Maps to the Stars,Maps to the Stars,2014,111,"Comedy,Drama,Mystery",6.2,45256,David Cronenberg
+tt2176013,nm0451321,1,actor,"[""Samar Anand""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Jab Tak Hai Jaan,Jab Tak Hai Jaan,2012,176,"Drama,Romance",6.7,63512,Yash Chopra
+tt21815562,nm0000134,1,actor,"[""Frank Costello""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Alto Knights,The Alto Knights,2025,123,"Biography,Crime,Drama",5.9,23668,Barry Levinson
+tt21815562,nm0000134,2,actor,"[""Vito Genovese""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Alto Knights,The Alto Knights,2025,123,"Biography,Crime,Drama",5.9,23668,Barry Levinson
+tt2186731,nm0000821,8,actor,"[""Sarjeroa Gaikwad""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Department,Department,2012,141,"Action,Crime,Thriller",3.1,1211,Ram Gopal Varma
+tt21917088,nm1500155,5,self,"[""Self""]",nm1500155,Robert Pattinson,Hollywood,star,1986,Werner Herzog: Radical Dreamer,Werner Herzog: Radical Dreamer,2022,102,"Biography,Documentary",7.1,964,Thomas von Steinaecker
+tt2212008,nm0000134,3,actor,"[""Dragna""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Bag Man,The Bag Man,2014,108,"Action,Crime,Drama",5.2,18037,David Grovic
+tt22379462,nm0000199,1,actor,"[""Billy Knight""]",nm0000199,Al Pacino,Hollywood,star,1940,Billy Knight,Billy Knight,2025,90,"Drama,Fantasy,Romance",5.8,183,Alec Griffen Roth
+tt2275802,nm0000821,2,actor,"[""Dwarka Anand""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Satyagraha,Satyagraha,2013,152,Drama,5.9,5644,Prakash Jha
+tt2277106,nm0000134,8,self,"[""Self""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Man Who Saved the World,The Man Who Saved the World,2013,110,"Biography,Documentary,Drama",7.5,2817,Peter Anthony
+tt2345737,nm1500155,2,actor,"[""Rey""]",nm1500155,Robert Pattinson,Hollywood,star,1986,The Rover,The Rover,2014,103,"Action,Crime,Drama",6.4,55650,David Michôd
+tt2345759,nm0000129,1,actor,"[""Nick Morton""]",nm0000129,Tom Cruise,Hollywood,star,1962,The Mummy,The Mummy,2017,110,"Action,Adventure,Fantasy",5.4,227478,Alex Kurtzman
+tt2361509,nm0000134,1,actor,"[""Ben""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Intern,The Intern,2015,121,"Comedy,Drama",7.1,318449,Nancy Meyers
+tt23739714,nm0747149,2,actor,"[""Professor Akash""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,School Dairies,School Dairies,2019,,Drama,,,Shahroze Sadath
+tt2381249,nm0000129,1,actor,"[""Ethan Hunt""]",nm0000129,Tom Cruise,Hollywood,star,1962,Mission: Impossible - Rogue Nation,Mission: Impossible - Rogue Nation,2015,131,"Action,Adventure,Thriller",7.4,453108,Christopher McQuarrie
+tt2401097,nm1210124,1,actor,"[""Cam""]",nm1210124,Taylor Lautner,Hollywood,comparison,1992,Tracers,Tracers,2015,94,"Action,Crime,Drama",5.6,20953,Daniel Benmayor
+tt2404311,nm0000134,1,actor,"[""Fred Blake""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Family,The Family,2013,111,"Comedy,Crime,Thriller",6.3,129814,Luc Besson
+tt2404311,nm0000134,2,actor,"[""Giovanni Manzoni""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Family,The Family,2013,111,"Comedy,Crime,Thriller",6.3,129814,Luc Besson
+tt24069260,nm0000821,1,actor,,nm0000821,Amitabh Bachchan,Bollywood,star,1942,Naam Tha Kanhaiyalal,Naam Tha Kanhaiyalal,2022,,Documentary,8.8,22,Pawan Kumar
+tt2446980,nm0000134,2,actor,"[""Rudy""]",nm0000134,Robert De Niro,Hollywood,star,1943,Joy,Joy,2015,124,"Biography,Drama",6.6,154163,David O. Russell
+tt2461132,nm0451321,1,actor,"[""Chandramohan 'Charlie' Sharma""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Happy New Year,Happy New Year,2014,180,"Action,Comedy,Drama",5.1,45633,Farah Khan
+tt2479478,nm1210124,4,actor,"[""Lil Pete""]",nm1210124,Taylor Lautner,Hollywood,comparison,1992,The Ridiculous 6,The Ridiculous 6,2015,119,"Action,Adventure,Comedy",4.9,59971,Frank Coraci
+tt25151132,nm0747149,1,actor,,nm0747149,Rahul Roy,Bollywood,comparison,1966,Radhe Shyam,Radhe Shyam,,,"Action,Comedy",,,Abhishek Singh
+tt26930709,nm0000821,1,actor,,nm0000821,Amitabh Bachchan,Bollywood,star,1942,Section 84,Section 84,2026,,"Drama,Thriller",,,Ribhu Dasgupta
+tt26936666,nm0000821,2,actor,"[""Sathyadev""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Vettaiyan,Vettaiyan,2024,163,"Action,Crime,Drama",6.8,41738,T.J. Gnanavel
+tt27011532,nm0000199,3,actor,,nm0000199,Al Pacino,Hollywood,star,1940,Easy's Waltz,Easy's Waltz,2025,103,"Crime,Drama,Music",6.0,164,Nic Pizzolatto
+tt27052307,nm0000199,1,actor,"[""Vincenzo Vaccaro""]",nm0000199,Al Pacino,Hollywood,star,1940,Maserati: The Brothers,Maserati: The Brothers,2026,92,"Biography,Drama,Sport",7.5,2101,Bobby Moresco
+tt27139868,nm0451321,1,actor,,nm0451321,Shah Rukh Khan,Bollywood,star,1965,Yo Yo Honey Singh: Famous,Yo Yo Honey Singh: Famous,2024,80,"Documentary,Drama",6.8,5111,Mozez Singh
+tt27351074,nm0000138,2,actor,"[""Chris Shiherlis""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Heat 2,Heat 2,,,"Action,Crime,Drama",,,Michael Mann
+tt27351074,nm0000199,5,actor,,nm0000199,Al Pacino,Hollywood,star,1940,Heat 2,Heat 2,,,"Action,Crime,Drama",,,Michael Mann
+tt2735372,nm0747149,4,actor,,nm0747149,Rahul Roy,Bollywood,comparison,1966,Charminar Boys,Charminar Boys,2006,,Romance,,,Basit Khan
+tt27370004,nm0451321,1,actor,"[""Pathaan""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Tiger vs Pathaan,Tiger vs Pathaan,,,,,,Siddharth Anand
+tt27549797,nm0000138,1,actor,,nm0000138,Leonardo DiCaprio,Hollywood,star,1974,What Happens at Night,What Happens at Night,,,"Drama,Horror,Mystery",,,Martin Scorsese
+tt27731385,nm0000129,7,self,"[""Self""]",nm0000129,Tom Cruise,Hollywood,star,1962,2023 MTV Movie & TV Awards,2023 MTV Movie & TV Awards,2023,75,,4.0,43,Joe DeMaio
+tt27757681,nm0000199,1,actor,,nm0000199,Al Pacino,Hollywood,star,1940,Assassination,Assassination,,,Thriller,,,Barry Levinson
+tt2797242,nm0000821,8,self,"[""Self""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Bombay Talkies,Bombay Talkies,2013,127,"Crime,Drama",6.6,6114,"Zoya Akhtar, Dibakar Banerjee, Karan Johar, Anurag Kashyap"
+tt28004222,nm0451321,1,actor,,nm0451321,Shah Rukh Khan,Bollywood,star,1965,Operation Khukri,Operation Khukri,,,,,,Ashutosh Gowariker
+tt28102362,nm0000821,3,actor,,nm0000821,Amitabh Bachchan,Bollywood,star,1942,The Umesh Chronicles,The Umesh Chronicles,2024,124,"Drama,Romance",7.2,29,Pooja Kaul
+tt2815902,nm1500155,6,actor,"[""Charles""]",nm1500155,Robert Pattinson,Hollywood,star,1986,The Childhood of a Leader,The Childhood of a Leader,2015,115,Drama,6.2,7798,Brady Corbet
+tt2815902,nm1500155,7,actor,"[""The Leader""]",nm1500155,Robert Pattinson,Hollywood,star,1986,The Childhood of a Leader,The Childhood of a Leader,2015,115,Drama,6.2,7798,Brady Corbet
+tt28222781,nm0000821,1,actor,,nm0000821,Amitabh Bachchan,Bollywood,star,1942,Untitled SRK-Suhana-Marflix movie,Untitled SRK-Suhana-Marflix movie,,,Action,,,Sujoy Ghosh
+tt28228084,nm0451321,1,actor,,nm0451321,Shah Rukh Khan,Bollywood,star,1965,King,King,2026,197,"Action,Crime,Drama",,,Siddharth Anand
+tt2822864,nm1210124,1,actor,"[""Reymund Hightower""]",nm1210124,Taylor Lautner,Hollywood,comparison,1992,Run the Tide,Run the Tide,2016,97,Drama,5.1,1342,Soham Mehta
+tt2893490,nm0000199,1,actor,"[""Manglehorn""]",nm0000199,Al Pacino,Hollywood,star,1940,Manglehorn,Manglehorn,2014,97,Drama,5.5,8520,David Gordon Green
+tt28992043,nm0000821,1,actor,,nm0000821,Amitabh Bachchan,Bollywood,star,1942,Hasmukh Pighal Gaya,Hasmukh Pighal Gaya,,,,,,
+tt29028861,nm0000134,2,self,"[""Self""]",nm0000134,Robert De Niro,Hollywood,star,1943,Michael Caton-Jones: Film Is Forever,Michael Caton-Jones: Film Is Forever,2027,90,Documentary,,,Joseph McLean
+tt2923316,nm0159789,1,actor,"[""James Kelly""]",nm0159789,Hayden Christensen,Hollywood,comparison,1981,American Heist,American Heist,2014,94,"Action,Crime,Drama",5.0,18291,Sarik Andreasyan
+tt2926068,nm0000821,10,actor,"[""Pratap""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Manam,Manam,2014,163,"Comedy,Drama,Fantasy",8.0,13534,Vikram K. Kumar
+tt2948840,nm1500155,1,actor,"[""Dennis Stock""]",nm1500155,Robert Pattinson,Hollywood,star,1986,Life,Life,2015,111,"Biography,Drama",6.1,9603,Anton Corbijn
+tt29883627,nm0451321,1,actor,,nm0451321,Shah Rukh Khan,Bollywood,star,1965,Main Hoon Na 2,Main Hoon Na 2,,,,,,Farah Khan
+tt30057115,nm0000199,3,actor,"[""Robert Maheu""]",nm0000199,Al Pacino,Hollywood,star,1940,Killing Castro,Killing Castro,2026,113,"Biography,Drama,Thriller",5.1,302,Eif Rivera
+tt3011960,nm0000199,1,actor,"[""Ray Archer""]",nm0000199,Al Pacino,Hollywood,star,1940,Hangman,Hangman,2017,98,"Crime,Drama,Horror",5.2,21944,Johnny Martin
+tt30144839,nm0000138,1,actor,"[""Bob""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,One Battle After Another,One Battle After Another,2025,161,"Crime,Thriller",7.6,464913,Paul Thomas Anderson
+tt3068260,nm0000821,1,actor,,nm0000821,Amitabh Bachchan,Bollywood,star,1942,Ganga Devi,Ganga Devi,2012,,Drama,5.6,75,"Abhishek Chadha, Abhishek Chhadha"
+tt30849976,nm0000129,1,actor,"[""Capt. Pete 'Maverick' Mitchell""]",nm0000129,Tom Cruise,Hollywood,star,1962,Top Gun 3,Top Gun 3,,,"Action,Drama",,,
+tt3103454,nm0000134,8,self,"[""Self - Interviewee""]",nm0000134,Robert De Niro,Hollywood,star,1943,Trespassing Bergman,Bergmans video,2013,107,Documentary,7.2,1069,"Jane Magnusson, Hynek Pallas"
+tt3112900,nm0000199,9,actor,"[""King Herod""]",nm0000199,Al Pacino,Hollywood,star,1940,Salomé,Salomé,2013,81,Drama,6.2,2481,Al Pacino
+tt31187120,nm0747149,2,actor,,nm0747149,Rahul Roy,Bollywood,comparison,1966,I Am Ready,I Am Ready,,,Drama,,,Vijay Gowada
+tt31378509,nm1500155,7,actor,"[""Scytale""]",nm1500155,Robert Pattinson,Hollywood,star,1986,Dune: Part Three,Dune: Part Three,2026,150,"Action,Adventure,Drama",7.9,60976,Denis Villeneuve
+tt3143812,nm0000134,1,actor,"[""Ted Delaney""]",nm0000134,Robert De Niro,Hollywood,star,1943,After Exile,After Exile,,,"Crime,Drama",,,
+tt31450459,nm0000129,1,actor,"[""Rockwell""]",nm0000129,Tom Cruise,Hollywood,star,1962,Digger,Digger,2026,128,"Comedy,Drama",7.5,52540,Alejandro G. Iñárritu
+tt31500246,nm0000199,1,actor,"[""King Lear""]",nm0000199,Al Pacino,Hollywood,star,1940,Lear Rex,Lear Rex,,,Drama,,,Bernard Rose
+tt3169758,nm0000134,4,self,"[""Self""]",nm0000134,Robert De Niro,Hollywood,star,1943,Abicinema,Abicinema,1975,70,Documentary,,,Giuseppe Bertolucci
+tt32140499,nm0000138,1,actor,"[""Frank Sinatra""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,The Old Blue Eyes,The Old Blue Eyes,,,"Biography,Drama,History",,,Martin Scorsese
+tt32194932,nm0000199,1,actor,"[""Father Theophilus Riesinger""]",nm0000199,Al Pacino,Hollywood,star,1940,The Ritual,The Ritual,2025,98,"Drama,Horror,Thriller",4.6,7983,David Midell
+tt3239126,nm0747149,1,actor,"[""Nikhil""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,To B or Not to B,To B or Not to B,2016,113,"Drama,Family,Thriller",8.4,19,Vierendrra Lalit
+tt32491325,nm0000129,2,actor,,nm0000129,Tom Cruise,Hollywood,star,1962,The Gauntlet,The Gauntlet,,,"Action,Crime,Thriller",,,Christopher McQuarrie
+tt3276924,nm0000134,1,actor,"[""Francis 'The Pope' Silva""]",nm0000134,Robert De Niro,Hollywood,star,1943,Heist,Heist,2015,93,"Action,Crime,Drama",6.1,34951,Scott Mann
+tt32857401,nm0000821,1,actor,,nm0000821,Amitabh Bachchan,Bollywood,star,1942,Fakt Purusho Maate,Fakt Purusho Maate,2024,136,"Comedy,Drama",6.8,393,"Jay Bodas, Parth Trivedi"
+tt33060185,nm0747149,4,actor,"[""Masiha""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Jeevan Ki Jung,Jeevan Ki Jung,2024,117,Drama,,,Shashikant Sharma
+tt33071426,nm1500155,2,actor,"[""Charlie""]",nm1500155,Robert Pattinson,Hollywood,star,1986,The Drama,The Drama,2026,105,"Comedy,Drama,Romance",7.1,154857,Kristoffer Borgli
+tt33092415,nm0000821,1,actor,,nm0000821,Amitabh Bachchan,Bollywood,star,1942,Untitled Parveen Babi Biopic Project,Untitled Parveen Babi Biopic Project,,,,,,Shonali Bose
+tt3312180,nm0159789,1,actor,"[""Kurt""]",nm0159789,Hayden Christensen,Hollywood,comparison,1981,The Last Man,The Last Man,2019,100,"Action,Drama,Mystery",3.7,1875,Rodrigo H. Vila
+tt33257541,nm0000138,3,self,"[""Self""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Nikola Tesla Valovi Prihodnosti,Nikola Tesla Valovi Prihodnosti,2024,,Documentary,,,Janja Glogovac
+tt33581195,nm0000821,1,actor,,nm0000821,Amitabh Bachchan,Bollywood,star,1942,The Real Superstar,The Real Superstar,2024,68,Drama,6.3,14,Cédric Dupire
+tt33764258,nm1500155,4,actor,"[""Antinous""]",nm1500155,Robert Pattinson,Hollywood,star,1986,The Odyssey,The Odyssey,2026,173,"Action,Adventure,Drama",8.3,634725,Christopher Nolan
+tt3393786,nm0000129,1,actor,"[""Jack Reacher""]",nm0000129,Tom Cruise,Hollywood,star,1962,Jack Reacher: Never Go Back,Jack Reacher: Never Go Back,2016,118,"Action,Thriller",6.2,197614,Edward Zwick
+tt3405236,nm0451321,1,actor,"[""Raees""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Raees,Raees,2017,143,"Action,Crime,Drama",6.6,55726,Rahul Dholakia
+tt3415692,nm0000821,1,actor,"[""Bheeshma""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Mahabharat,Mahabharat,2013,105,"Action,Adventure,Animation",5.3,852,Amman Khann
+tt34206385,nm1500155,1,actor,"[""Chris Hansen""]",nm1500155,Robert Pattinson,Hollywood,star,1986,Primetime,Primetime,2026,109,"Biography,Comedy,Crime",6.8,61010,Lance Oppenheim
+tt34385341,nm0000129,1,actor,"[""Cole Trickle""]",nm0000129,Tom Cruise,Hollywood,star,1962,Days of Thunder,Days of Thunder,2028,,"Action,Drama,Sport",,,Jonathan Levine
+tt34715843,nm0000129,1,actor,,nm0000129,Tom Cruise,Hollywood,star,1962,Broadsword,Broadsword,,,"Action,Drama,Thriller",,,Christopher McQuarrie
+tt3495026,nm0451321,1,actor,"[""Gaurav Chandna""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Fan,Fan,2016,142,"Action,Drama,Thriller",6.8,54388,Maneesh Sharma
+tt3495026,nm0451321,2,actor,"[""Aryan Khanna""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Fan,Fan,2016,142,"Action,Drama,Thriller",6.8,54388,Maneesh Sharma
+tt34966140,nm0000134,1,actor,"[""Jack Byrnes""]",nm0000134,Robert De Niro,Hollywood,star,1943,Focker In-Law,Focker In-Law,2026,105,"Comedy,Drama",6.3,11328,John Hamburg
+tt3502976,nm0000199,1,actor,"[""Saro Mammoliti""]",nm0000199,Al Pacino,Hollywood,star,1940,Captivated,Captivated,,,"Crime,Thriller",,,Dito Montiel
+tt3531852,nm0000821,1,actor,"[""Bhoothnath""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Bhoothnath Returns,Bhoothnath Returns,2014,155,"Comedy,Drama,Fantasy",6.5,7532,Nitesh Tiwari
+tt3532216,nm0000129,1,actor,"[""Barry Seal""]",nm0000129,Tom Cruise,Hollywood,star,1962,American Made,American Made,2017,115,"Action,Comedy,Crime",7.2,241123,Doug Liman
+tt35891507,nm0000138,1,actor,,nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Untitled Hawaii-Set Crime Drama,Untitled Hawaii-Set Crime Drama,,,"Crime,Drama,History",,,Martin Scorsese
+tt35932843,nm0451321,1,actor,,nm0451321,Shah Rukh Khan,Bollywood,star,1965,Pathaan 2,Pathaan 2,,,,,,
+tt36070849,nm0747149,3,actor,,nm0747149,Rahul Roy,Bollywood,comparison,1966,Soul Rain,Soul Rain,2008,,Action,,,Sanjay Bhatia
+tt36075035,nm0747149,2,actor,,nm0747149,Rahul Roy,Bollywood,comparison,1966,Dated,Dated,2008,,Crime,,,Shiirshak S. Anand
+tt36379995,nm0000138,1,actor,,nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Midnight Vendetta,Midnight Vendetta,,,"Crime,History,Romance",,,Martin Scorsese
+tt36384245,nm0000138,1,actor,,nm0000138,Leonardo DiCaprio,Hollywood,star,1974,The Devil in the White City,The Devil in the White City,,,"Crime,History,Horror",,,Martin Scorsese
+tt3658772,nm0000199,3,actor,"[""Charles Abrams""]",nm0000199,Al Pacino,Hollywood,star,1940,Misconduct,Misconduct,2016,106,"Crime,Drama,Mystery",5.3,19322,Shintaro Shimosawa
+tt3767372,nm0000821,2,actor,"[""Bhaskor Banerjee""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Piku,Piku,2015,123,"Comedy,Drama",7.6,37710,Shoojit Sircar
+tt37715566,nm0000134,3,self,"[""Self""]",nm0000134,Robert De Niro,Hollywood,star,1943,Make-Up Man: The Michael Westmore Documentary,Make-Up Man: The Michael Westmore Documentary,,,Documentary,,,Jonathan West
+tt3836958,nm0000821,1,actor,"[""Amitabh Sinha""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Shamitabh,Shamitabh,2015,155,Drama,6.7,8339,R Balki
+tt3836958,nm0000821,2,actor,"[""Shamitabh""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Shamitabh,Shamitabh,2015,155,Drama,6.7,8339,R Balki
+tt38677100,nm0000199,1,actor,,nm0000199,Al Pacino,Hollywood,star,1940,Father Joe,Father Joe,2026,116,"Action,Crime,Drama",6.4,109,Barthélémy Grossmann
+tt39151096,nm0000821,3,actor,"[""Jai""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Sholay: The Final Cut,Sholay: The Final Cut,2025,209,"Action,Adventure,Comedy",8.9,281,Ramesh Sippy
+tt3945988,nm0000821,1,actor,"[""Scene from Manzil""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Monsoon,Monsoon,2014,108,"Documentary,Drama",7.5,79,Sturla Gunnarsson
+tt3974914,nm0747149,6,actor,"[""Khan""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Phir Tauba Tauba,Phir Tauba Tauba,2008,109,"Comedy,Crime,Romance",3.7,25,T.L.V. Prasad
+tt40184910,nm0000821,2,actor,,nm0000821,Amitabh Bachchan,Bollywood,star,1942,Kalki 2,Kalki 2,2027,,"Action,Drama,Fantasy",,,Nag Ashwin
+tt40747676,nm0000821,1,actor,"[""Sarkar (Subash Nagre)""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Sarkar 4,Sarkar 4,,,Action,,,Ram Gopal Varma
+tt40761568,nm0159789,2,actor,"[""Anakin Skywalker""]",nm0159789,Hayden Christensen,Hollywood,comparison,1981,Ahsoka: The Patterson Cut,Ahsoka: The Patterson Cut,2024,157,Sci-Fi,7.2,61,Dave Filoni
+tt4320352,nm0000821,2,actor,,nm0000821,Amitabh Bachchan,Bollywood,star,1942,Zindagi Ek Safar,Zindagi Ek Safar,1988,120,"Biography,Documentary,Musical",8.3,41,Sandip Ray
+tt4337690,nm0159789,2,actor,"[""Don Piper""]",nm0159789,Hayden Christensen,Hollywood,comparison,1981,90 Minutes in Heaven,90 Minutes in Heaven,2015,121,Drama,5.0,4967,Michael Polish
+tt43675910,nm0000134,1,self,"[""Self - Co-Founder - Tribeca Festival""]",nm0000134,Robert De Niro,Hollywood,star,1943,Tribeca 25,Tribeca 25,2026,52,Documentary,6.1,110,Matt Tyrnauer
+tt4417524,nm0000821,1,self,"[""Self""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Shiv Putra Swami Ayappa,Shiv Putra Swami Ayappa,1990,,Drama,,,P.S. Mani
+tt4479168,nm0747149,5,actor,,nm0747149,Rahul Roy,Bollywood,comparison,1966,Bipasha: The Black Beauty,Bipasha: The Black Beauty,2006,,Thriller,,,Shailendra Singh Rajput
+tt4532038,nm0000134,1,actor,"[""Ed""]",nm0000134,Robert De Niro,Hollywood,star,1943,The War with Grandpa,The War with Grandpa,2020,94,"Comedy,Drama,Family",5.7,29061,Tim Hill
+tt4535650,nm0451321,1,actor,"[""Raj""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Dilwale,Dilwale,2015,158,"Action,Comedy,Drama",5.1,42997,Rohit Shetty
+tt4535650,nm0451321,2,actor,"[""Kaali""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Dilwale,Dilwale,2015,158,"Action,Comedy,Drama",5.1,42997,Rohit Shetty
+tt45597976,nm0000821,3,self,"[""Self""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Joy Awards 2023,Joy Awards 2023,2023,180,"Drama,Music",7.7,28,Amjad Qafeiti
+tt4744086,nm0000821,2,actor,"[""Cameo""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Ki & Ka,Ki & Ka,2016,126,"Comedy,Romance",5.7,6827,R Balki
+tt4814290,nm0000821,1,actor,"[""John Biswas""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Te3n,Te3n,2016,136,"Crime,Drama,Mystery",7.2,15279,Ribhu Dasgupta
+tt4827558,nm1500155,1,actor,"[""Monte""]",nm1500155,Robert Pattinson,Hollywood,star,1986,High Life,High Life,2018,113,"Drama,Horror,Sci-Fi",5.7,46541,Claire Denis
+tt4846232,nm1500155,1,actor,"[""Connie Nikas""]",nm1500155,Robert Pattinson,Hollywood,star,1986,Good Time,Good Time,2017,102,"Crime,Drama,Thriller",7.3,162253,"Benny Safdie, Josh Safdie"
+tt4897380,nm0310173,1,actor,,nm0310173,Kumar Gaurav,Bollywood,comparison,1956,My Daddy Strongest,My Daddy Strongest,2006,,Comedy,,,Rahul Kapoor
+tt4912910,nm0000129,1,actor,"[""Ethan Hunt""]",nm0000129,Tom Cruise,Hollywood,star,1962,Mission: Impossible - Fallout,Mission: Impossible - Fallout,2018,147,"Action,Adventure,Thriller",7.7,428439,Christopher McQuarrie
+tt5047264,nm0000821,1,self,"[""Self""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Hamara Dharam,Hamara Dharam,1975,,Documentary,,,N.K. Issar
+tt5126922,nm0000199,1,actor,"[""Seymour Tolbin""]",nm0000199,Al Pacino,Hollywood,star,1940,The Pirates of Somalia,The Pirates of Somalia,2017,116,"Biography,Drama",6.7,12275,Bryan Buckley
+tt5200404,nm0000129,1,actor,,nm0000129,Tom Cruise,Hollywood,star,1962,Deeper,Deeper,,,"Drama,Horror,Sci-Fi",,,Doug Liman
+tt5261646,nm0000821,2,actor,"[""Narrator""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,The Warrior Prince: Sourav Ganguly,The Warrior Prince: Sourav Ganguly,2012,80,"Biography,Documentary",8.5,31,
+tt53364326,nm0000821,3,self,"[""Self""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,The Inner and Outer World of Shahrukh Khan,The Inner and Outer World of Shahrukh Khan,2005,,Documentary,,,Nasreen Munni Kabir
+tt5420210,nm0000134,1,actor,"[""Max Barber""]",nm0000134,Robert De Niro,Hollywood,star,1943,The Comeback Trail,The Comeback Trail,2020,104,"Comedy,Crime",5.7,15071,George Gallo
+tt5446438,nm0000138,1,actor,,nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Conquest,Conquest,,,Drama,,,
+tt5519506,nm0000199,7,actor,"[""Maurice Gangnat""]",nm0000199,Al Pacino,Hollywood,star,1940,Modi: Three Days on the Wing of Madness,Modi: Three Days on the Wing of Madness,2024,108,"Comedy,Drama",5.5,1138,Johnny Depp
+tt5533308,nm0000134,2,self,"[""Self""]",nm0000134,Robert De Niro,Hollywood,star,1943,I Am Duran,I Am Durán,2019,84,"Biography,Documentary,Sport",7.2,625,Mat Hodgson
+tt5537002,nm0000138,1,actor,"[""Ernest Burkhart""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Killers of the Flower Moon,Killers of the Flower Moon,2023,206,"Crime,Drama,History",7.5,318243,Martin Scorsese
+tt5537002,nm0000134,2,actor,"[""William Hale""]",nm0000134,Robert De Niro,Hollywood,star,1943,Killers of the Flower Moon,Killers of the Flower Moon,2023,206,"Crime,Drama,History",7.5,318243,Martin Scorsese
+tt5571734,nm0000821,1,actor,"[""Deepak Sehgal""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Pink,Pink,2016,136,"Crime,Drama,Thriller",8.0,53096,Aniruddha Roy Chowdhury
+tt5605730,nm0747149,10,self,"[""Self""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Cabaret,Cabaret,2019,95,"Drama,Musical,Thriller",3.2,280,"Kaustav Narayan Niyogi, Gill Shubham"
+tt5617712,nm0000129,1,actor,"[""Cage""]",nm0000129,Tom Cruise,Hollywood,star,1962,Edge of Tomorrow 2,Edge of Tomorrow 2,,,"Action,Adventure,Sci-Fi",,,Doug Liman
+tt5677450,nm0000134,1,self,"[""Self""]",nm0000134,Robert De Niro,Hollywood,star,1943,Ray McAnally M'Athair,Ray McAnally M'Athair,2011,,"Biography,Documentary",,,Brian Reddin
+tt5742874,nm0000821,2,actor,"[""Subhash Nagre""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Sarkar 3,Sarkar 3,2017,130,"Crime,Drama",5.0,2491,Ram Gopal Varma
+tt5742874,nm0000821,3,actor,"[""Sarkar""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Sarkar 3,Sarkar 3,2017,130,"Crime,Drama",5.0,2491,Ram Gopal Varma
+tt5785116,nm0000821,1,actor,"[""Narrator""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Begum Jaan,Begum Jaan,2017,128,"Action,Drama,History",5.6,3168,Srijit Mukherji
+tt5785132,nm0000821,2,actor,"[""Vijay Singh Rajput""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Aankhen 2,Aankhen 2,,,Thriller,,,Abhinay Deo
+tt5881528,nm1500155,1,actor,"[""Samuel Alabaster""]",nm1500155,Robert Pattinson,Hollywood,star,1986,Damsel,Damsel,2018,113,"Comedy,Drama,Western",5.5,6560,"David Zellner, Nathan Zellner"
+tt5884234,nm0159789,2,actor,"[""Will""]",nm0159789,Hayden Christensen,Hollywood,comparison,1981,First Kill,First Kill,2017,97,"Action,Thriller",5.0,13151,Steven C. Miller
+tt5904948,nm0000821,1,actor,"[""Dharma Chakra""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Veergatha,Veergatha,2016,,History,4.2,21,Sanjeev Sharma Ronkel
+tt5928576,nm0000821,3,actor,"[""Voiceover""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Wah Taj,Wah Taj,2016,125,"Comedy,Drama",5.4,173,Ajit Sinha
+tt5929776,nm0000138,1,self,"[""Self - Narrator""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Before the Flood,Before the Flood,2016,96,"Documentary,News",8.1,29873,Fisher Stevens
+tt5946128,nm0451321,2,actor,"[""Dr. Jehangir Khan""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Dear Zindagi,Dear Zindagi,2016,151,"Drama,Romance",7.4,48272,Gauri Shinde
+tt5970844,nm0000821,3,actor,"[""Khudabaksh""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Thugs of Hindostan,Thugs of Hindostan,2018,164,"Action,Adventure",4.1,23315,Vijay Krishna Acharya
+tt5997666,nm0451321,1,actor,"[""Harinder 'Harry' Singh Nehra""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Jab Harry Met Sejal,Jab Harry Met Sejal,2017,143,"Comedy,Drama,Romance",5.1,24707,Imtiaz Ali
+tt6149154,nm1500155,3,actor,"[""Officer Mandel""]",nm1500155,Robert Pattinson,Hollywood,star,1986,Waiting for the Barbarians,Waiting for the Barbarians,2019,112,"Drama,History",6.0,17276,Ciro Guerra
+tt6277462,nm0000821,1,actor,"[""Guru""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Brahmastra Part One: Shiva,Brahmastra Part One: Shiva,2022,167,"Action,Adventure,Fantasy",5.6,117224,Ayan Mukerji
+tt6277462,nm0451321,5,actor,"[""Scientist (Mohan Bhargav)""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Brahmastra Part One: Shiva,Brahmastra Part One: Shiva,2022,167,"Action,Adventure,Fantasy",5.6,117224,Ayan Mukerji
+tt6299040,nm0000821,9,actor,"[""Narrator""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,The Ghazi Attack,The Ghazi Attack,2017,116,"Action,Drama,Thriller",7.5,16331,Sankalp Reddy
+tt6352572,nm0000821,1,actor,,nm0000821,Amitabh Bachchan,Bollywood,star,1942,Karishmaa,Karishmaa,,,Action,,,Sunil Sikand
+tt6371946,nm0747149,6,actor,,nm0747149,Rahul Roy,Bollywood,comparison,1966,Elaan,Elaan,2011,145,Action,7.6,11,Dhiraj Kumar
+tt6372054,nm0747149,5,actor,,nm0747149,Rahul Roy,Bollywood,comparison,1966,Chhava,Chhava,2006,,Action,,,Prashant Vilankar
+tt6487156,nm0000138,1,actor,"[""Joe Petrosino""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,The Black Hand,The Black Hand,,,"Crime,Drama",,,
+tt6527426,nm0451321,1,actor,"[""Bauua Singh""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Zero,Zero,2018,164,"Comedy,Drama,Romance",5.2,33613,Aanand L Rai
+tt6580564,nm0000821,1,actor,"[""Dattatraya Vakharia""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,102 Not Out,102 Not Out,2018,102,"Comedy,Drama",7.4,8007,Umesh Shukla
+tt6723592,nm1500155,2,actor,"[""Neil""]",nm1500155,Robert Pattinson,Hollywood,star,1986,Tenet,Tenet,2020,150,"Action,Sci-Fi,Thriller",7.3,720647,Christopher Nolan
+tt6957966,nm0159789,2,actor,"[""Leo Campo""]",nm0159789,Hayden Christensen,Hollywood,comparison,1981,Little Italy,Little Italy,2018,102,"Comedy,Romance",5.7,20355,Donald Petrie
+tt7050946,nm0000199,2,actor,"[""James J. Laughlin""]",nm0000199,Al Pacino,Hollywood,star,1940,American Traitor: The Trial of Axis Sally,American Traitor: The Trial of Axis Sally,2021,109,"Drama,History,War",5.7,3872,Michael Polish
+tt7131622,nm0000138,1,actor,"[""Rick Dalton""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Once Upon a Time in... Hollywood,Once Upon a Time in... Hollywood,2019,161,"Comedy,Drama",7.6,992503,Quentin Tarantino
+tt7220688,nm0747149,3,actor,,nm0747149,Rahul Roy,Bollywood,comparison,1966,Sabse Bada Mujrim,Sabse Bada Mujrim,2013,,Drama,5.5,9,Dhiraj Kumar
+tt7251298,nm0000138,1,actor,"[""Leonardo da Vinci""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Leonardo da Vinci,Leonardo da Vinci,,,"Biography,Drama,History",,,
+tt7283064,nm0000821,2,actor,"[""Gosayi Venkanna""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Sye Raa Narasimha Reddy,Sye Raa Narasimha Reddy,2019,167,"Action,Adventure,Drama",7.2,9548,Surender Reddy
+tt7286456,nm0000134,2,actor,"[""Murray Franklin""]",nm0000134,Robert De Niro,Hollywood,star,1943,Joker,Joker,2019,122,"Drama,Thriller",8.3,1743209,Todd Phillips
+tt7367966,nm0747149,10,actor,"[""D'Costa""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,2016 the End,2016 the End,2017,130,Comedy,4.6,155,Jaideep Chopra
+tt7428530,nm0000138,1,actor,"[""Theodore Roosevelt""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Roosevelt,Roosevelt,,,"Biography,Drama,History",,,Martin Scorsese
+tt7621064,nm0000821,1,self,"[""Self""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Louder Together,Louder Together,2017,52,"Documentary,Music",6.2,46,"Ryan Gall, James Marcus Haney"
+tt7621064,nm0000138,3,self,"[""Self""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Louder Together,Louder Together,2017,52,"Documentary,Music",6.2,46,"Ryan Gall, James Marcus Haney"
+tt7621064,nm0451321,9,self,"[""Self""]",nm0451321,Shah Rukh Khan,Bollywood,star,1965,Louder Together,Louder Together,2017,52,"Documentary,Music",6.2,46,"Ryan Gall, James Marcus Haney"
+tt7881530,nm0747149,7,actor,"[""Ralph""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Bachpan Ek Dhokha,Bachpan Ek Dhokha,2015,,,,,Rajiv Sharma
+tt7984734,nm1500155,1,actor,"[""Thomas Howard""]",nm1500155,Robert Pattinson,Hollywood,star,1986,The Lighthouse,The Lighthouse,2019,109,"Drama,Fantasy,Horror",7.3,315910,Robert Eggers
+tt8130968,nm0000821,1,actor,"[""Badal Gupta""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Badla,Badla,2019,118,"Crime,Drama,Mystery",7.8,35700,Sujoy Ghosh
+tt8161786,nm0000138,4,actor,,nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Sauvage: Survivre au Cinéma,Sauvage: Survivre au Cinéma,2017,56,Documentary,,,"Stéphane Bergouhnioux, Jean-Marie Nizan"
+tt8373206,nm0000134,1,actor,"[""Salvo""]",nm0000134,Robert De Niro,Hollywood,star,1943,About My Father,About My Father,2023,90,Comedy,5.8,20082,Laura Terruso
+tt8427036,nm0000821,8,self,"[""Self - Cameo""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Helicopter Eela,Helicopter Eela,2018,135,Drama,5.5,1393,Pradeep Sarkar
+tt8537578,nm0747149,7,actor,"[""Inspector Arsan""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Sayonee,Sayonee,2020,111,"Action,Musical,Romance",5.8,1920,"Nitin Kumar Gupta, Abhay Singhal"
+tt8983228,nm0000821,1,actor,"[""Vijay Borade""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Jhund,Jhund,2022,176,"Biography,Drama,Sport",7.4,26323,Nagraj Manjule
+tt9020400,nm0000821,1,actor,"[""Narrator""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,The President's Bodyguard,The President's Bodyguard,2018,,Documentary,,,Robin Roy
+tt9114472,nm0000138,2,actor,"[""Narrator""]",nm0000138,Leonardo DiCaprio,Hollywood,star,1974,Ice on Fire,Ice on Fire,2019,88,Documentary,7.4,1801,Leila Conners
+tt9201782,nm0747149,1,actor,"[""Inspector Bilas""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,Death of an Ambassador,Death of an Ambassador,,100,Mystery,,,Nitin Kumar Gupta
+tt9337544,nm0747149,2,actor,"[""Thapar Nikhil""]",nm0747149,Rahul Roy,Bollywood,comparison,1966,A Thin Line,A Thin Line,2019,104,Drama,9.0,28,Vierendrra Lalit
+tt9362736,nm1500155,2,actor,"[""Jackson""]",nm1500155,Robert Pattinson,Hollywood,star,1986,Die My Love,Die My Love,2025,118,"Drama,Thriller",6.0,52912,Lynne Ramsay
+tt9537274,nm0000821,2,actor,,nm0000821,Amitabh Bachchan,Bollywood,star,1942,The Intern,The Intern,,,"Comedy,Drama,Thriller",,,Amit Ravindernath Sharma
+tt9603208,nm0000129,1,actor,"[""Ethan Hunt""]",nm0000129,Tom Cruise,Hollywood,star,1962,Mission: Impossible - The Final Reckoning,Mission: Impossible - The Final Reckoning,2025,169,"Action,Adventure,Thriller",7.1,246974,Christopher McQuarrie
+tt9603212,nm0000129,1,actor,"[""Ethan Hunt""]",nm0000129,Tom Cruise,Hollywood,star,1962,Mission: Impossible - Dead Reckoning Part One,Mission: Impossible - Dead Reckoning Part One,2023,163,"Action,Adventure,Thriller",7.6,336609,Christopher McQuarrie
+tt9818048,nm0000821,2,self,"[""Self""]",nm0000821,Amitabh Bachchan,Bollywood,star,1942,Decoding Shankar,Decoding Shankar,2018,52,"Documentary,Music",3.0,11,Deepti Pillay Sivan

@@ -23,11 +23,12 @@ def test_verdict():
     assert verdict(150, 100) == "average"
     assert verdict(50, 100) == "flop"
     assert verdict(None, 100) == "unknown"
+    assert verdict(1, 100) == "unknown"  # streaming / token release
 
 
 def test_build():
     imdb = pd.DataFrame({
-        "tconst": ["tt1", "tt2", "tt3"], "nconst": ["nm1"] * 3, "ordering": ["1", "4", "9"],
+        "tconst": ["tt1", "tt2", "tt3"], "nconst": ["nm1"] * 3, "ordering": ["1", "5", "9"],
         "category": ["actor", "actor", "self"], "characters": ['["Vijay"]', '["Raj"]', '["Himself"]'],
         "imdb_id": ["nm1"] * 3, "star": ["A"] * 3, "industry": ["Hollywood"] * 3,
         "group": ["star"] * 3, "birth_year": ["1950"] * 3, "film": ["F1", "F2", "F3"],
@@ -48,3 +49,29 @@ def test_build():
     assert df.gross_adj_usd[0] == 300  # 30 * (100 / 10)
     assert df.franchise.tolist() == [True, False, False]
     assert df.star_age[0] == 20
+
+
+def test_parse_inr_edge_cases():
+    assert parse_inr("₹, see below") is None
+    assert parse_inr("₹12. crore") == 12e7
+
+
+def test_build_wikipedia_inr():
+    imdb = pd.DataFrame({
+        "tconst": ["tt9"], "nconst": ["nm2"], "ordering": ["1"], "category": ["actor"],
+        "characters": ['["Raj"]'], "imdb_id": ["nm2"], "star": ["B"], "industry": ["Bollywood"],
+        "group": ["star"], "birth_year": ["1965"], "film": ["F"], "originalTitle": ["F"],
+        "release_year": ["1995"], "runtime_min": ["180"], "genres": ["Romance"],
+        "imdb_rating": ["8.0"], "imdb_votes": ["100"], "director": ["D"],
+    })
+    wiki = pd.DataFrame({"tconst": ["tt9"], "wiki_title": ["F"], "wiki_budget": [4e7],
+                         "wiki_budget_currency": ["INR"], "wiki_gross": [1e9],
+                         "wiki_gross_currency": ["INR"], "wiki_film_series": [True]})
+    cpi = pd.DataFrame({"country": ["USA", "USA", "IND", "IND"], "year": [1995, 2024] * 2,
+                        "cpi": [50, 100, 10, 100]})
+    df = build(imdb, None, wiki, cpi)
+    row = df.iloc[0]
+    assert row.verdict == "hit"
+    assert row.data_quality == "low"
+    assert row.franchise
+    assert abs(row.gross_adj_usd - 1e9 * 10 / 83.7) < 1

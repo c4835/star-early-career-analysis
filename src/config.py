@@ -22,7 +22,7 @@ STARS = [
 # stardom did not last. Resolved by name (+ birth year) from IMDb name.basics.
 COMPARISON = [
     {"name": "Kumar Gaurav", "birth_year": 1956, "industry": "Bollywood"},
-    {"name": "Rahul Roy", "birth_year": 1968, "industry": "Bollywood"},
+    {"name": "Rahul Roy", "birth_year": 1966, "industry": "Bollywood"},
     {"name": "Hayden Christensen", "birth_year": 1981, "industry": "Hollywood"},
     {"name": "Taylor Lautner", "birth_year": 1992, "industry": "Hollywood"},
 ]
