@@ -1,0 +1,6 @@
+# Raw IMDb dumps are multi-GB and re-downloadable; processed CSVs are committed.
+data/raw/*.tsv.gz
+data/raw/*_cache.json
+__pycache__/
+.ipynb_checkpoints/
+.env
